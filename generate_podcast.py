@@ -4,6 +4,7 @@ import glob
 import asyncio
 import datetime
 import urllib.request
+import urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
 import edge_tts
@@ -19,7 +20,6 @@ YOUTUBE_HANDLES = [
     "https://www.youtube.com/@aivtuber2866",
 ]
 
-# GitHub PagesのベースURLを環境変数から自動生成
 REPO_OWNER, REPO_NAME = os.environ["GITHUB_REPOSITORY"].split("/")
 BASE_URL = f"https://{REPO_OWNER}.github.io/{REPO_NAME}"
 DOCS_DIR = "docs"
@@ -28,13 +28,32 @@ os.makedirs(EPISODES_DIR, exist_ok=True)
 
 
 def get_channel_id(handle_url):
-    """YouTubeの@ハンドルURLからチャンネルIDを取得"""
-    req = urllib.request.Request(handle_url, headers={"User-Agent": "Mozilla/5.0"})
+    """YouTubeの@ハンドルURLからチャンネルIDを取得（日本語URL・同意画面対策済み）"""
+    # 日本語を含むURLパスを正しくエンコード
+    parsed = urllib.parse.urlsplit(handle_url)
+    encoded_path = urllib.parse.quote(parsed.path, safe="/@")
+    safe_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, encoded_path, parsed.query, parsed.fragment))
+
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
+        "Cookie": "CONSENT=YES+cb.20210328-17-p0.en+FX+667",
+    }
+    req = urllib.request.Request(safe_url, headers=headers)
     try:
         html = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
-        match = re.search(r'"channelId":"(UC[\w-]+)"', html)
-        if match:
-            return match.group(1)
+        patterns = [
+            r'itemprop="identifier" content="(UC[\w-]+)"',
+            r'itemprop="channelId" content="(UC[\w-]+)"',
+            r'"externalId":"(UC[\w-]+)"',
+            r'"channelId":"(UC[\w-]+)"',
+            r'https://www\.youtube\.com/channel/(UC[\w-]+)',
+        ]
+        for p in patterns:
+            match = re.search(p, html)
+            if match:
+                return match.group(1)
+        print(f"IDパターン不一致 ({handle_url})")
     except Exception as e:
         print(f"ID取得失敗 ({handle_url}): {e}")
     return None
@@ -95,14 +114,17 @@ def generate_radio_script(videos):
     jst = datetime.timezone(datetime.timedelta(hours=9))
     today_str = datetime.datetime.now(jst).strftime("%Y年%m月%d日")
 
-    videos_text = ""
-    for i, v in enumerate(videos, 1):
-        videos_text += (
-            f"\n{i}. チャンネル: {v['channel']}\n"
-            f"   タイトル: {v['title']}\n"
-            f"   URL: {v['link']}\n"
-            f"   概要抜粋: {v['description']}\n"
-        )
+    if videos:
+        videos_text = ""
+        for i, v in enumerate(videos, 1):
+            videos_text += (
+                f"\n{i}. チャンネル: {v['channel']}\n"
+                f"   タイトル: {v['title']}\n"
+                f"   URL: {v['link']}\n"
+                f"   概要抜粋: {v['description']}\n"
+            )
+    else:
+        videos_text = "本日は対象チャンネルからの新着動画が取得できませんでした。AI業界の一般的な注目トピックを1つ紹介してください。"
 
     prompt = f"""
 あなたはプロのラジオパーソナリティです。
@@ -118,7 +140,7 @@ def generate_radio_script(videos):
 - 音声合成でそのまま読み上げるため、マークダウン記号（# や * や URLなど）やト書き（[BGM]など）は一切書かず、純粋に読み上げるセリフ本文のみを出力すること。
 """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.8-flash",
         contents=prompt,
     )
     return response.text.strip()
@@ -135,7 +157,6 @@ def build_rss_feed(today_slug, today_title, videos):
     jst = datetime.timezone(datetime.timedelta(hours=9))
     now = datetime.datetime.now(jst)
 
-    # 古いMP3を14件以上あれば削除して容量節約
     mp3_files = sorted(glob.glob(os.path.join(EPISODES_DIR, "*.mp3")), reverse=True)
     for old_file in mp3_files[14:]:
         os.remove(old_file)
@@ -149,7 +170,6 @@ def build_rss_feed(today_slug, today_title, videos):
         size = os.path.getsize(mp3_path)
         mp3_url = f"{BASE_URL}/episodes/{filename}"
 
-        # 概要欄（本日の回には動画URL一覧を載せる）
         if slug == today_slug:
             links_str = "\n".join([f"・{v['channel']}：{v['title']}\n  {v['link']}" for v in videos])
             desc = f"{today_title}\n\n【今朝のピックアップ動画】\n{links_str}"
@@ -158,7 +178,6 @@ def build_rss_feed(today_slug, today_title, videos):
             desc = f"{slug} の朝のYouTubeブリーフィング"
             ep_title = f"{slug} 朝のYouTubeブリーフィング"
 
-        # XMLエスケープ
         desc_esc = desc.replace("&", "&").replace("<", "<").replace(">", ">")
         title_esc = ep_title.replace("&", "&").replace("<", "<").replace(">", ">")
 
