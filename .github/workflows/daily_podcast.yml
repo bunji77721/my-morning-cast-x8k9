@@ -1,0 +1,39 @@
+name: Daily YouTube Podcast
+
+on:
+  schedule:
+    # 日本時間 毎朝4:00 (UTC 19:00) に自動実行
+    - cron: '0 19 * * *'
+  # 手動テスト実行ボタンを有効化
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-podcast:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai edge-tts
+
+      - name: Generate Podcast MP3 and RSS
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_podcast.py
+
+      - name: Commit and push generated podcast
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add docs/
+          git commit -m "Add daily podcast episode" || exit 0
+          git push
