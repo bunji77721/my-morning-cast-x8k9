@@ -6,6 +6,7 @@ import datetime
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape
 from email.utils import format_datetime
 import edge_tts
 from google import genai
@@ -28,8 +29,7 @@ os.makedirs(EPISODES_DIR, exist_ok=True)
 
 
 def get_channel_id(handle_url):
-    """YouTubeの@ハンドルURLからチャンネルIDを取得（日本語URL・同意画面対策済み）"""
-    # 日本語を含むURLパスを正しくエンコード
+    """YouTubeの@ハンドルURLからチャンネルIDを取得"""
     parsed = urllib.parse.urlsplit(handle_url)
     encoded_path = urllib.parse.quote(parsed.path, safe="/@")
     safe_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, encoded_path, parsed.query, parsed.fragment))
@@ -60,7 +60,7 @@ def get_channel_id(handle_url):
 
 
 def fetch_recent_videos(hours=48):
-    """各チャンネルのRSSから直近の動画を取得（新着ゼロ時は最新3本をフォールバック）"""
+    """各チャンネルのRSSから直近の動画を取得"""
     now = datetime.datetime.now(datetime.timezone.utc)
     cutoff = now - datetime.timedelta(hours=hours)
     recent_videos = []
@@ -153,7 +153,7 @@ async def text_to_mp3(text, output_path):
 
 
 def build_rss_feed(today_slug, today_title, videos):
-    """Podcast用のfeed.xmlを生成（直近14日分を保持）"""
+    """Podcast用のfeed.xmlを生成（CDATA対応・Apple Podcast準拠）"""
     jst = datetime.timezone(datetime.timedelta(hours=9))
     now = datetime.datetime.now(jst)
 
@@ -178,25 +178,28 @@ def build_rss_feed(today_slug, today_title, videos):
             desc = f"{slug} の朝のYouTubeブリーフィング"
             ep_title = f"{slug} 朝のYouTubeブリーフィング"
 
-        desc_esc = desc.replace("&", "&").replace("<", "<").replace(">", ">")
-        title_esc = ep_title.replace("&", "&").replace("<", "<").replace(">", ">")
+        # CDATA内で問題になる文字列だけ安全化
+        safe_desc = desc.replace("]]>", "]]]]><![CDATA[>")
+        title_esc = escape(ep_title)
 
         items_xml += f"""
     <item>
       <title>{title_esc}</title>
-      <description>{desc_esc}</description>
-      <enclosure url="{mp3_url}" length="{size}" type="audio/mpeg" />
-      <guid>{mp3_url}</guid>
+      <description><![CDATA[{safe_desc}]]></description>
+      <enclosure url="{escape(mp3_url)}" length="{size}" type="audio/mpeg" />
+      <guid isPermaLink="false">{escape(mp3_url)}</guid>
       <pubDate>{format_datetime(now)}</pubDate>
     </item>"""
 
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Ch2：朝のYouTube AIラジオ</title>
-    <link>{BASE_URL}</link>
+    <link>{escape(BASE_URL)}</link>
     <description>フォロー中YouTuberの新着を毎朝自動要約してお届けする自分専用ポッドキャスト</description>
-    <language>ja</language>{items_xml}
+    <language>ja</language>
+    <itunes:author>My Morning Cast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>{items_xml}
   </channel>
 </rss>
 """
