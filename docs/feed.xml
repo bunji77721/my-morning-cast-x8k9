@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Ch2：朝のYouTube AIラジオ</title>
+    <link>https://bunji77721.github.io/my-morning-cast-x8k9</link>
+    <description>フォロー中YouTuberの新着を毎朝自動要約してお届けする自分専用ポッドキャスト</description>
+    <language>ja</language>
+    <item>
+      <title>2026-11-30 朝のYouTube AIラジオ</title>
+      <description>2026-11-30 朝のYouTube AIラジオ
+
+【今朝のピックアップ動画】
+・Leo Tohyama：【AIボイスレコーダー】GLIDiC AI +u Budsレビュー。録音したあとは、AIコーチが振り返りまで。使ってわかった3つの強みと改善点。
+  https://www.youtube.com/watch?v=JCiOiuFeVqw
+・Leo Tohyama：Mac miniのデータ置き場、外付けSSD・HDD・NASを全部比べて決めた【UGREEN NAS DH2300】
+  https://www.youtube.com/watch?v=5rGSvWVcfVM
+・KEITO【AI&WEB ch】：Google AI『Antigravity（アンチグラビティ）』を完全解説【この動画1本で理解できる】
+  https://www.youtube.com/watch?v=oB-x9TG1xcM
+・KEITO【AI&WEB ch】：無料で使える Gemini の新機能 Tasks in Gemini #PR #Google #Gemini
+  https://www.youtube.com/shorts/ch_z510sIyE
+・にゃんたのAIチャンネル：ClaudeもChatGPTもこれ一つ！AIエージェント「Hermes Agent」の便利な機能や使い方を解説してみた
+  https://www.youtube.com/watch?v=r8INU7OVA3I</description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3" length="2009808" type="audio/mpeg" />
+      <guid>https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 06:52:08 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
