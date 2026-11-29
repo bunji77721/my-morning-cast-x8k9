@@ -23,8 +23,8 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install google-genai edge-tts
-
+        run: pip install google-genai edge-tts youtube-transcript-api
+        
       - name: Generate Podcast MP3 and RSS
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
