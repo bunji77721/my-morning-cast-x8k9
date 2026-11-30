@@ -8,23 +8,26 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>2026-11-30 朝のYouTube AIラジオ</title>
-      <description><![CDATA[2026-11-30 朝のYouTube AIラジオ
+      <title>2026-12-01 朝のYouTube AIラジオ</title>
+      <description><![CDATA[2026-12-01 朝のYouTube AIラジオ
 
 【今朝のピックアップ動画】
-・Leo Tohyama：【AIボイスレコーダー】GLIDiC AI +u Budsレビュー。録音したあとは、AIコーチが振り返りまで。使ってわかった3つの強みと改善点。
+・KEITO【AI&WEB ch】：Claude AI活用 Lv.1 〜 Lv.3
+  https://www.youtube.com/shorts/hTEC5pMiVyI
+・Leo Tohyama：対面会議はカードで、電話とオンライン会議はイヤホンで録る。AIボイスレコーダー「GLIDiC AI +u Buds」レビュー
   https://www.youtube.com/watch?v=JCiOiuFeVqw
 ・KEITO【AI&WEB ch】：Google AI『Antigravity（アンチグラビティ）』を完全解説【この動画1本で理解できる】
-  https://www.youtube.com/watch?v=oB-x9TG1xcM
-・Leo Tohyama：Mac miniのデータ置き場、外付けSSD・HDD・NASを全部比べて決めた【UGREEN NAS DH2300】
-  https://www.youtube.com/watch?v=5rGSvWVcfVM
-・KEITO【AI&WEB ch】：無料で使える Gemini の新機能 Tasks in Gemini #PR #Google #Gemini
-  https://www.youtube.com/shorts/ch_z510sIyE
-・にゃんたのAIチャンネル：ClaudeもChatGPTもこれ一つ！AIエージェント「Hermes Agent」の便利な機能や使い方を解説してみた
-  https://www.youtube.com/watch?v=r8INU7OVA3I]]></description>
+  https://www.youtube.com/watch?v=oB-x9TG1xcM]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-01.mp3" length="7462080" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 08:51:50 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026-11-30 朝のYouTubeブリーフィング</title>
+      <description><![CDATA[2026-11-30 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3" length="10368864" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3</guid>
-      <pubDate>Mon, 30 Nov 2026 08:44:53 +0900</pubDate>
+      <pubDate>Tue, 01 Dec 2026 08:51:50 +0900</pubDate>
     </item>
   </channel>
 </rss>
