@@ -150,20 +150,9 @@ def fetch_recent_videos(hours=48):
     return selected
 
 
-def call_gemini(client, prompt, max_retries=5):
-    """Gemini API呼び出し（503混雑時は長めに待機してリトライ＋別モデルへ自動フォールバック）"""
-    models_to_try = [MODEL_NAME]
-    try:
-        # 予備モデルをAPIから自動取得（flash系を優先）
-        for m in client.models.list():
-            name = m.name.replace("models/", "")
-            if "gemini" in name and "flash" in name and name not in models_to_try:
-                models_to_try.append(name)
-    except Exception:
-        pass
-
-    last_error = None
-    for model_name in models_to_try[:3]:
+def call_gemini(client, prompt, max_retries=3):
+    """Gemini API呼び出し（普段は3.8-flash、混雑や上限時は3.5-flash-liteへ自動切替）"""
+    for model_name in [MODEL_NAME, "gemini-3.5-flash-lite"]:
         for attempt in range(max_retries):
             try:
                 response = client.models.generate_content(
@@ -173,16 +162,15 @@ def call_gemini(client, prompt, max_retries=5):
                 time.sleep(5)
                 return response.text.strip()
             except Exception as e:
-                last_error = e
                 err_str = str(e)
-                # 404（非対応モデル）ならすぐ次のモデルへ
-                if "404" in err_str or "NOT_FOUND" in err_str:
-                    print(f"モデル非対応のためスキップ ({model_name})")
+                print(f"APIエラー ({model_name} / {attempt + 1}/{max_retries}回目): {err_str}")
+                # 429(上限到達)なら待たずにすぐ予備モデルへ切替
+                if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str:
                     break
-                wait_sec = 30 * (attempt + 1)
-                print(f"API一時エラー ({model_name} / {attempt + 1}/{max_retries}回目): {wait_sec}秒待って再試行します")
-                time.sleep(wait_sec)
-    raise last_error
+                if attempt < max_retries - 1:
+                    time.sleep(20 * (attempt + 1))
+        print(f"{model_name} から予備モデルへ切り替えます...")
+    raise RuntimeError("すべてのモデルで生成に失敗しました")
 
 def generate_all_script_parts(videos):
     """オープニング・動画ごとの深掘り特集・エンディングをパート別に生成"""
