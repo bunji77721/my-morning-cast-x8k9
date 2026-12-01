@@ -8,26 +8,33 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>2026-12-01 朝のYouTube AIラジオ</title>
-      <description><![CDATA[2026-12-01 朝のYouTube AIラジオ
+      <title>2026-12-02 朝のYouTube AIラジオ</title>
+      <description><![CDATA[2026-12-02 朝のYouTube AIラジオ
 
 【今朝のピックアップ動画】
+・AI仙人 【AI歴10年・ガチADHD男】：【初心者に多い】アカ凍結や情報漏洩リスク、実は危険なAIの使い方を実体験ベースで教える
+  https://www.youtube.com/watch?v=IL3Hglo5wgQ
+・KEITO【AI&WEB ch】：これは良い！Claudeにデスクトップアプリを作る機能が！？
+  https://www.youtube.com/watch?v=CYB_k15uwaM
 ・KEITO【AI&WEB ch】：Claude AI活用 Lv.1 〜 Lv.3
-  https://www.youtube.com/shorts/hTEC5pMiVyI
-・Leo Tohyama：対面会議はカードで、電話とオンライン会議はイヤホンで録る。AIボイスレコーダー「GLIDiC AI +u Buds」レビュー
-  https://www.youtube.com/watch?v=JCiOiuFeVqw
-・KEITO【AI&WEB ch】：Google AI『Antigravity（アンチグラビティ）』を完全解説【この動画1本で理解できる】
-  https://www.youtube.com/watch?v=oB-x9TG1xcM]]></description>
+  https://www.youtube.com/shorts/hTEC5pMiVyI]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-02.mp3" length="7914960" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:20:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026-12-01 朝のYouTubeブリーフィング</title>
+      <description><![CDATA[2026-12-01 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-01.mp3" length="7462080" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 08:51:50 +0900</pubDate>
+      <pubDate>Wed, 02 Dec 2026 06:20:39 +0900</pubDate>
     </item>
     <item>
       <title>2026-11-30 朝のYouTubeブリーフィング</title>
       <description><![CDATA[2026-11-30 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3" length="10368864" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-11-30.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 08:51:50 +0900</pubDate>
+      <pubDate>Wed, 02 Dec 2026 06:20:39 +0900</pubDate>
     </item>
   </channel>
 </rss>
