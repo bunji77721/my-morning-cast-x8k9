@@ -1,10 +1,8 @@
-name: Daily YouTube Podcast
+name: Daily Podcasts (Ch1 & Ch2)
 
 on:
   schedule:
-    # 日本時間 毎朝4:00 (UTC 19:00) に自動実行
-    - cron: '0 19 * * *'
-  # 手動テスト実行ボタンを有効化
+    - cron: '0 19 * * *' # 毎日 04:00 JST (19:00 UTC)
   workflow_dispatch:
 
 permissions:
@@ -24,16 +22,36 @@ jobs:
 
       - name: Install dependencies
         run: pip install google-genai edge-tts youtube-transcript-api
-        
-      - name: Generate Podcast MP3 and RSS
+
+      - name: Generate Ch1 (AI & Tech News Podcast)
+        id: ch1
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_ch1_podcast.py
+
+      - name: Generate Ch2 (YouTube Podcast)
+        id: ch2
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python generate_podcast.py
 
-      - name: Commit and push generated podcast
+      - name: Commit and Push updated episodes
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/
-          git commit -m "Add daily podcast episode" || exit 0
-          git push
+          if git diff --staged --quiet; then
+            echo "本日の新規配信ファイルはありません（お休み）"
+          else
+            git commit -m "Update daily podcasts $(date +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Check workflow status
+        if: steps.ch1.outcome == 'failure' || steps.ch2.outcome == 'failure'
+        run: |
+          echo "エラーが発生した番組があります (Ch1: ${{ steps.ch1.outcome }}, Ch2: ${{ steps.ch2.outcome }})"
+          exit 1
