@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Ch1：朝のAI・テックニュースラジオ</title>
+    <link>https://bunji77721.github.io/my-morning-cast-x8k9</link>
+    <description>主要AIサービスの公式アップデートと国内外のエンジニア注目記事を毎朝まとめる自分専用ポッドキャスト</description>
+    <language>ja</language>
+    <itunes:author>My Morning Cast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-16 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-16 朝のAI・テックニュースラジオ
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] The judgement bubble
+  https://openai.com/index/the-judgement-bubble
+・[OpenAI公式] Dynamic Weird Machine Programming
+  https://openai.com/index/dynamic-weird-machine-programming
+・[OpenAI公式] AI use is accelerating. So is the gap between companies.
+  https://openai.com/index/enterprise-ai-in-2027
+・[OpenAI公式] How Meesho lets AI clear low-risk pull requests
+  https://openai.com/business/customer-stories/meesho-code-review-codex
+・[Google AI公式] A more helpful creative agent in Google Flow
+  https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+・[Google AI公式] How Gemini 4 is helping scientists accelerate their research
+  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう
+  https://zenn.dev/calloc134/articles/react-side-effect-patterns
+・[Zennトレンド] 新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長
+  https://zenn.dev/wn_engineering/articles/860ac6c7c92239
+・[Zennトレンド] 半年前からCrashlyticsをほぼ開かなくなった話
+  https://zenn.dev/kauche/articles/abd42586d7eff0
+・[Zennトレンド] プレゼンテーションの自己紹介に意図を持たせる
+  https://zenn.dev/knowledgework/articles/cdca056bf193c0
+・[Zennトレンド] Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1
+  https://zenn.dev/dataheroes/articles/8499a9eb0b1179
+・[はてなブックマークIT] 今すぐ Lean を使うのをやめてください - cannorin.net
+  https://www.cannorin.net/blog/2026-12-16-lean
+・[はてなブックマークIT] 確信した。「日本人はAIに対する考え方を間違えている」 - Qiita
+  https://qiita.com/stella44/items/e477bcd2042477273b66
+・[はてなブックマークIT] IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている
+  https://anond.hatelabo.jp/20261215161418]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-16.mp3" length="7524864" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 09:19:47 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
