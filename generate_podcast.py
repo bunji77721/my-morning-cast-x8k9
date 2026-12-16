@@ -1,6 +1,7 @@
 import os
 import re
 import glob
+import json
 import time
 import asyncio
 import datetime
@@ -23,16 +24,37 @@ YOUTUBE_HANDLES = [
     "https://www.youtube.com/@aivtuber2866",
 ]
 
-MAX_VIDEOS_PER_EPISODE = 5  # 1回の番組で深掘りする最大動画数（4〜5本で約20〜25分）
+MAX_VIDEOS_PER_EPISODE = 5
+KEEP_EPISODES = 10
 MODEL_NAME = "gemini-3.8-flash"
+FALLBACK_MODEL = "gemini-3.5-flash-lite"
 
+JST = datetime.timezone(datetime.timedelta(hours=9))
 REPO_OWNER, REPO_NAME = os.environ["GITHUB_REPOSITORY"].split("/")
 BASE_URL = f"https://{REPO_OWNER}.github.io/{REPO_NAME}"
 DOCS_DIR = "docs"
 EPISODES_DIR = os.path.join(DOCS_DIR, "episodes")
-TMP_DIR = "tmp_audio"
+SEEN_FILE = os.path.join(DOCS_DIR, "seen_ch2.json")
+META_FILE = os.path.join(DOCS_DIR, "meta_ch2.json")
+TMP_DIR = "tmp_audio_ch2"
+
 os.makedirs(EPISODES_DIR, exist_ok=True)
 os.makedirs(TMP_DIR, exist_ok=True)
+
+
+def load_json(path, default):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return default
+
+
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
 
 
 def get_channel_id(handle_url):
@@ -66,17 +88,15 @@ def get_channel_id(handle_url):
 
 
 def extract_video_id(url):
-    """YouTubeのURLから動画IDを抽出"""
     m = re.search(r"(?:v=|/shorts/|youtu\.be/)([a-zA-Z0-9_-]{11})", url)
-    return m.group(1) if m else None
+    return m.group(1) if m else url
 
 
 def fetch_transcript(video_id):
     """動画の字幕（日本語優先）を取得。失敗時は空文字を返す"""
-    if not video_id:
+    if not video_id or len(video_id) != 11:
         return ""
     try:
-        # 新旧バージョンのyoutube-transcript-api両対応
         if hasattr(YouTubeTranscriptApi, "get_transcript"):
             entries = YouTubeTranscriptApi.get_transcript(video_id, languages=["ja", "en"])
             text = " ".join([e.get("text", "") for e in entries])
@@ -90,13 +110,14 @@ def fetch_transcript(video_id):
         return ""
 
 
-def fetch_recent_videos(hours=48):
-    """各チャンネルのRSSから直近の動画を取得し、字幕もあわせて収集"""
-    now = datetime.datetime.now(datetime.timezone.utc)
-    cutoff = now - datetime.timedelta(hours=hours)
-    recent_videos = []
-    fallback_videos = []
+def fetch_yesterday_videos(seen_ids):
+    """前日（JST 0:00〜23:59）に公開された未放送動画のみを取得"""
+    now_jst = datetime.datetime.now(JST)
+    today_start = now_jst.replace(hour=0, minute=0, second=0, microsecond=0)
+    yesterday_start = today_start - datetime.timedelta(days=1)
+    print(f"対象期間 (JST): {yesterday_start.isoformat()} 〜 {today_start.isoformat()}")
 
+    candidates = []
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
         "media": "http://search.yahoo.com/mrss/",
@@ -111,38 +132,34 @@ def fetch_recent_videos(hours=48):
             xml_data = urllib.request.urlopen(rss_url, timeout=15).read()
             root = ET.fromstring(xml_data)
             channel_name = root.find("atom:title", ns).text
-            for entry in root.findall("atom:entry", ns)[:3]:
+            for entry in root.findall("atom:entry", ns)[:5]:
                 title = entry.find("atom:title", ns).text
                 link = entry.find("atom:link", ns).attrib["href"]
-                published_str = entry.find("atom:published", ns).text
-                pub_dt = datetime.datetime.fromisoformat(published_str.replace("Z", "+00:00"))
-                desc_el = entry.find("media:group/media:description", ns)
-                desc = (desc_el.text or "")[:1200] if desc_el is not None else ""
+                video_id = extract_video_id(link)
+                if video_id in seen_ids:
+                    continue
 
-                item = {
-                    "channel": channel_name,
-                    "title": title,
-                    "link": link,
-                    "video_id": extract_video_id(link),
-                    "published": published_str,
-                    "description": desc,
-                    "transcript": "",
-                }
-                if pub_dt >= cutoff:
-                    recent_videos.append((pub_dt, item))
-                else:
-                    fallback_videos.append((pub_dt, item))
+                published_str = entry.find("atom:published", ns).text
+                pub_dt_jst = datetime.datetime.fromisoformat(published_str.replace("Z", "+00:00")).astimezone(JST)
+
+                if yesterday_start <= pub_dt_jst < today_start:
+                    desc_el = entry.find("media:group/media:description", ns)
+                    desc = (desc_el.text or "")[:1200] if desc_el is not None else ""
+                    candidates.append((pub_dt_jst, {
+                        "channel": channel_name,
+                        "title": title,
+                        "link": link,
+                        "video_id": video_id,
+                        "published": pub_dt_jst.isoformat(),
+                        "description": desc,
+                        "transcript": "",
+                    }))
         except Exception as e:
             print(f"RSS取得失敗 ({url}): {e}")
 
-    recent_videos.sort(key=lambda x: x[0], reverse=True)
-    selected = [x[1] for x in recent_videos[:MAX_VIDEOS_PER_EPISODE]]
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    selected = [x[1] for x in candidates[:MAX_VIDEOS_PER_EPISODE]]
 
-    if not selected and fallback_videos:
-        fallback_videos.sort(key=lambda x: x[0], reverse=True)
-        selected = [x[1] for x in fallback_videos[:3]]
-
-    # 選ばれた動画だけ字幕を取得
     for v in selected:
         v["transcript"] = fetch_transcript(v["video_id"])
         print(f"動画準備完了: {v['title'][:25]}... (字幕文字数: {len(v['transcript'])})")
@@ -151,8 +168,8 @@ def fetch_recent_videos(hours=48):
 
 
 def call_gemini(client, prompt, max_retries=3):
-    """Gemini API呼び出し（普段は3.8-flash、混雑や上限時は3.5-flash-liteへ自動切替）"""
-    for model_name in [MODEL_NAME, "gemini-3.5-flash-lite"]:
+    """普段は3.8-flash、混雑や上限時は3.5-flash-liteへ自動切替"""
+    for model_name in [MODEL_NAME, FALLBACK_MODEL]:
         for attempt in range(max_retries):
             try:
                 response = client.models.generate_content(
@@ -164,94 +181,105 @@ def call_gemini(client, prompt, max_retries=3):
             except Exception as e:
                 err_str = str(e)
                 print(f"APIエラー ({model_name} / {attempt + 1}/{max_retries}回目): {err_str}")
-                # 429(上限到達)なら待たずにすぐ予備モデルへ切替
                 if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str:
                     break
                 if attempt < max_retries - 1:
                     time.sleep(20 * (attempt + 1))
         print(f"{model_name} から予備モデルへ切り替えます...")
-    raise RuntimeError("すべてのモデルで生成に失敗しました")
+    raise RuntimeError("すべてのモデルで台本生成に失敗しました")
 
-def generate_all_script_parts(videos):
-    """オープニング・動画ごとの深掘り特集・エンディングをパート別に生成"""
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    jst = datetime.timezone(datetime.timedelta(hours=9))
-    today_str = datetime.datetime.now(jst).strftime("%Y年%m月%d日")
-    parts = []
 
-    titles_list = "\n".join([f"- {v['channel']}：{v['title']}" for v in videos])
-
-    # 1. オープニング
-    opening_prompt = f"""
-あなたはプロのラジオパーソナリティです。今日は{today_str}です。
-愛犬（ダリとベティ）との朝の散歩中に聴くポッドキャスト番組「Ch2：朝のYouTube AIラジオ」のオープニングトークを作成してください。
-【今日紹介するラインナップ】
-{titles_list}
-
-【ルール】
-- 300〜400文字程度。明るく自然な話し言葉（「おはようございます！」から始める）。
-- 今日のラインナップをテンポよく予告し、最初のコーナーへ繋ぐこと。
-- 音声合成でそのまま読むため、記号（#や*）やト書き（[BGM]など）は一切書かないこと。
-"""
-    parts.append(call_gemini(client, opening_prompt))
-
-    # 2. 動画1本ごとの深掘り特集（1本あたり約1,500〜1,800文字＝約4〜5分）
-    for idx, v in enumerate(videos, 1):
-        source_body = (
+def format_videos_block(videos, start_idx):
+    blocks = []
+    for i, v in enumerate(videos, start_idx):
+        body = (
             f"【動画の字幕（文字起こし）】\n{v['transcript']}"
             if v["transcript"]
             else f"【動画の概要欄】\n{v['description']}"
         )
-        video_prompt = f"""
-あなたはテクノロジーとAIに精通したラジオパーソナリティです。
-リスナーが朝の散歩中にしっかりインプットできるよう、以下のYouTube動画1本を**じっくり深掘り解説する特集コーナー**の台本を書いてください。
+        blocks.append(
+            f"=== {i}本目 ===\n"
+            f"【チャンネル名】{v['channel']}\n"
+            f"【動画タイトル】{v['title']}\n"
+            f"{body}"
+        )
+    return "\n\n".join(blocks)
 
-【コーナー番号】{idx}本目（全{len(videos)}本中）
-【チャンネル名】{v['channel']}
-【動画タイトル】{v['title']}
-{source_body}
 
-【構成とボリュームのルール】
-- **必ず1,500〜1,800文字程度（読み上げ4〜5分）**の充実したボリュームで書くこと。表面的な紹介で終わらせないこと。
-- 以下の流れで深く掘り下げること：
-  1. どんなテーマ・課題意識の動画か（導入）
-  2. 動画の中で語られている具体的な内容、手順、比較ポイント、注目すべき発言や数値の解説
-  3. メリットだけでなく、注意点や限界、背景にあるAI業界のトレンドとの繋がり
-  4. 個人ユーザーとして今日からどう活かせるか、散歩後にGeminiと壁打ちするならどんな視点が面白いか
-- 自然な話し言葉で、聴いていて頭に入りやすいリズムにすること。
-- 音声合成でそのまま読み上げるため、マークダウン記号（#、*、-など）、URL、ト書きは一切含めないこと。
+def generate_all_script_parts(videos):
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    today_str = datetime.datetime.now(JST).strftime("%Y年%m月%d日")
+    parts = []
+
+    titles_list = "\n".join([f"- {v['channel']}：{v['title']}" for v in videos])
+    first_half = videos[:2]
+    second_half = videos[2:]
+
+    part1_prompt = f"""
+あなたはテクノロジーとAIに精通したプロのラジオパーソナリティです。今日は{today_str}です。
+愛犬（ダリとベティ）との朝の散歩中に聴くポッドキャスト番組「Ch2：朝のYouTube AIラジオ」の【前半パート】の台本を作成してください。
+
+【今日の全ラインナップ（昨日公開された新着・全{len(videos)}本）】
+{titles_list}
+
+【このパートで深掘りする動画（1〜{len(first_half)}本目）】
+{format_videos_block(first_half, 1)}
+
+【構成とボリュームのルール（厳守）】
+- 最初にオープニング（300〜400文字程度。「おはようございます！」から始め、今日のラインナップをテンポよく予告）。
+- 続いて、上記{len(first_half)}本の動画を1本ずつじっくり深掘り解説する。
+- **動画1本あたり1,500〜1,800文字程度**の充実したボリュームで書くこと。表面的なダイジェストにしないこと。
+- 各動画では「①テーマ・課題意識 → ②具体的な手順・比較・注目発言や数値 → ③メリットと注意点・業界トレンド → ④個人ユーザーとしての実践的な活かし方」まで音声だけで完結して理解できるように掘り下げること。
+- 音声合成でそのまま読み上げるため、マークダウン記号（#、*、-など）、URL、ト書き（[BGM]など）は含めないこと。
 """
-        print(f"台本生成中 ({idx}/{len(videos)}): {v['title'][:25]}...")
-        parts.append(call_gemini(client, video_prompt))
+    print("Ch2 台本生成中 (1/3): オープニング＋前半...")
+    parts.append(call_gemini(client, part1_prompt))
 
-    # 3. 視野拡張枠＆エンディング
-    ending_prompt = f"""
+    if second_half:
+        part2_prompt = f"""
+あなたはテクノロジーとAIに精通したプロのラジオパーソナリティです。
+ポッドキャスト番組「Ch2：朝のYouTube AIラジオ」の【後半パート】の台本を作成してください（「続いて後半にまいりましょう」などから自然に始める）。
+
+【このパートで深掘りする動画（3〜{len(videos)}本目）】
+{format_videos_block(second_half, 3)}
+
+【構成とボリュームのルール（厳守）】
+- 上記{len(second_half)}本の動画を1本ずつじっくり深掘り解説する。
+- **動画1本あたり1,500〜1,800文字程度**の充実したボリュームで書くこと。途中で省略したり短くまとめたりしないこと。
+- 各動画では「①テーマ・課題意識 → ②具体的な手順・比較・注目発言や数値 → ③メリットと注意点・業界トレンド → ④個人ユーザーとしての実践的な活かし方」まで音声だけで完結して理解できるように掘り下げること。
+- 音声合成でそのまま読み上げるため、マークダウン記号（#、*、-など）、URL、ト書きは含めないこと。
+"""
+        print("Ch2 台本生成中 (2/3): 後半...")
+        parts.append(call_gemini(client, part2_prompt))
+
+    part3_prompt = f"""
 あなたはプロのラジオパーソナリティです。
 以下のラインナップを解説し終えたあとの、番組の締めくくりパートを作成してください。
+
 【今日扱った動画】
 {titles_list}
 
 【構成とボリュームのルール】
-- 全体で800〜1,000文字程度（約2〜3分）。
-- 前半は【今日の視野拡張枠】として、今日の動画の文脈から一歩視野を広げた「次に知っておくと面白い海外トレンド・関連技術・異分野の視点」を1つ深く提案すること。
-- 後半は「散歩から帰ったら、気になったトピックをぜひGeminiと壁打ちしてみてください」といった締めくくりと、ダリとベティとの良い1日を願う挨拶で終えること。
-- 音声合成でそのまま読むため、記号（#や*）やト書きは一切書かないこと。
+- 全体で700〜900文字程度（約2分）。
+- 前半は【今日の視野拡張枠】として、今日の動画の文脈から一歩視野を広げた「次に知っておくと面白い海外トレンド・関連技術・異分野の視点」を1つわかりやすく解説すること。
+- 後半は今日のまとめと、ダリとベティとの気持ちの良い1日を願う爽やかな挨拶で終えること（チャットでの壁打ち案内などは入れず、ラジオ番組としてきれいに締めること）。
+- 音声合成でそのまま読むため、記号（#や*）やト書きは書かないこと。
 """
-    parts.append(call_gemini(client, ending_prompt))
+    print("Ch2 台本生成中 (3/3): 視野拡張枠＋エンディング...")
+    parts.append(call_gemini(client, part3_prompt))
+
     return parts
 
 
 async def generate_merged_mp3(parts, output_path):
-    """パートごとにEdge-TTSで音声化し、1本のMP3ファイルに結合する"""
     tmp_files = []
     for i, text in enumerate(parts):
         tmp_path = os.path.join(TMP_DIR, f"part_{i:02d}.mp3")
-        print(f"音声合成中 (パート {i+1}/{len(parts)}: {len(text)}文字)...")
+        print(f"Ch2 音声合成中 (パート {i+1}/{len(parts)}: {len(text)}文字)...")
         communicate = edge_tts.Communicate(text, voice="ja-JP-NanamiNeural", rate="+5%")
         await communicate.save(tmp_path)
         tmp_files.append(tmp_path)
 
-    # 同じ設定のMP3ファイルを順番に結合
     with open(output_path, "wb") as outfile:
         for tmp_path in tmp_files:
             with open(tmp_path, "rb") as infile:
@@ -259,15 +287,22 @@ async def generate_merged_mp3(parts, output_path):
             os.remove(tmp_path)
 
 
-def build_rss_feed(today_slug, today_title, videos):
-    """Podcast用のfeed.xmlを生成（CDATA対応・Apple Podcast準拠）"""
-    jst = datetime.timezone(datetime.timedelta(hours=9))
-    now = datetime.datetime.now(jst)
+def build_rss_feed(today_slug, today_title, videos, meta_db):
+    now = datetime.datetime.now(JST)
+    links_str = "\n".join([f"・{v['channel']}：{v['title']}\n  {v['link']}" for v in videos])
+    meta_db[today_slug] = {
+        "title": today_title,
+        "description": f"{today_title}\n\n【昨日の新着ピックアップ動画】\n{links_str}",
+        "pubDate": format_datetime(now),
+    }
 
     mp3_files = sorted(glob.glob(os.path.join(EPISODES_DIR, "*.mp3")), reverse=True)
-    for old_file in mp3_files[14:]:
+    for old_file in mp3_files[KEEP_EPISODES:]:
+        old_slug = os.path.basename(old_file).replace(".mp3", "")
         os.remove(old_file)
+        meta_db.pop(old_slug, None)
 
+    save_json(META_FILE, meta_db)
     mp3_files = sorted(glob.glob(os.path.join(EPISODES_DIR, "*.mp3")), reverse=True)
 
     items_xml = ""
@@ -277,24 +312,19 @@ def build_rss_feed(today_slug, today_title, videos):
         size = os.path.getsize(mp3_path)
         mp3_url = f"{BASE_URL}/episodes/{filename}"
 
-        if slug == today_slug:
-            links_str = "\n".join([f"・{v['channel']}：{v['title']}\n  {v['link']}" for v in videos])
-            desc = f"{today_title}\n\n【今朝のピックアップ動画】\n{links_str}"
-            ep_title = today_title
-        else:
-            desc = f"{slug} の朝のYouTubeブリーフィング"
-            ep_title = f"{slug} 朝のYouTubeブリーフィング"
+        info = meta_db.get(slug, {})
+        ep_title = info.get("title", f"{slug} 朝のYouTube AIラジオ")
+        desc = info.get("description", f"{slug} の朝のYouTubeブリーフィング")
+        pub_date = info.get("pubDate", format_datetime(now))
 
         safe_desc = desc.replace("]]>", "]]]]><![CDATA[>")
-        title_esc = escape(ep_title)
-
         items_xml += f"""
     <item>
-      <title>{title_esc}</title>
+      <title>{escape(ep_title)}</title>
       <description><![CDATA[{safe_desc}]]></description>
       <enclosure url="{escape(mp3_url)}" length="{size}" type="audio/mpeg" />
       <guid isPermaLink="false">{escape(mp3_url)}</guid>
-      <pubDate>{format_datetime(now)}</pubDate>
+      <pubDate>{pub_date}</pubDate>
     </item>"""
 
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -302,7 +332,7 @@ def build_rss_feed(today_slug, today_title, videos):
   <channel>
     <title>Ch2：朝のYouTube AIラジオ</title>
     <link>{escape(BASE_URL)}</link>
-    <description>フォロー中YouTuberの新着を毎朝自動要約してお届けする自分専用ポッドキャスト</description>
+    <description>フォロー中YouTuberの前日新着を毎朝深掘りしてお届けする自分専用ポッドキャスト</description>
     <language>ja</language>
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>{items_xml}
@@ -314,19 +344,28 @@ def build_rss_feed(today_slug, today_title, videos):
 
 
 def main():
-    jst = datetime.timezone(datetime.timedelta(hours=9))
-    today_slug = datetime.datetime.now(jst).strftime("%Y-%m-%d")
-    today_title = f"{today_slug} 朝のYouTube AIラジオ"
+    seen_ids = load_json(SEEN_FILE, [])
+    meta_db = load_json(META_FILE, {})
 
-    videos = fetch_recent_videos(hours=48)
-    print(f"取得動画数: {len(videos)}")
+    videos = fetch_yesterday_videos(set(seen_ids))
+    print(f"前日の未放送動画数: {len(videos)}")
+
+    if not videos:
+        print("前日に公開された新着動画がないため、本日のCh2はお休みします。")
+        return
+
+    today_slug = datetime.datetime.now(JST).strftime("%Y-%m-%d")
+    today_title = f"{today_slug} 朝のYouTube AIラジオ（全{len(videos)}本）"
 
     parts = generate_all_script_parts(videos)
     mp3_path = os.path.join(EPISODES_DIR, f"{today_slug}.mp3")
     asyncio.run(generate_merged_mp3(parts, mp3_path))
 
-    build_rss_feed(today_slug, today_title, videos)
-    print("5倍ボリューム版の生成が完了しました！")
+    build_rss_feed(today_slug, today_title, videos, meta_db)
+
+    new_seen = seen_ids + [v["video_id"] for v in videos if v["video_id"] not in seen_ids]
+    save_json(SEEN_FILE, new_seen[-300:])
+    print("Ch2の番組生成が完了しました！")
 
 
 if __name__ == "__main__":
