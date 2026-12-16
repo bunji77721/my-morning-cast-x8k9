@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-17 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-17 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] How Deutsche Telekom turns conversation into connection
+  https://openai.com/business/customer-stories/deutsche-telekom-iaw
+・[OpenAI公式] How Brex is testing Daybreak to speed up security reviews
+  https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+・[Google AI公式] Advancing frontier cyber defense with Gemini Titanium
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+・[OpenAI動向] ChatGPT とともに世界記録を更新 - OpenAI
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE1OaTVQeU9CZWVpZXc2MXAxUDJtdTVqT3ZmTlJHcXdYN3Y3OTNXUV9adGNOZWRXeVVYVGpHamMycnBZSVdfcUtDcENVZXRPQk5qVnViOEczQW8wNGp2MzM0RmxxQVRrM1F1bWE0UURn?oc=5
+・[OpenAI動向] ChatGPTが使えなくなった時の対処法｜「リクエストに問題があります（400）」など最新エラー別解決ガイド - AIsmiley
+  https://news.google.com/rss/articles/CBMid0FVX3lxTE1tSVlqNWdzX3dpX19kQUYydmxycm8yb29FWG1iN0FvZWQwYWIyeEJvVC1uMVZiazRkMTktdjQzWmdiYW1OU0lQR2hzcWh6ZHhQSURpeF9hR0VYeklabTlCQmNDM1poNURua1ZnRU5maDJGVHpzOTBZ?oc=5
+・[OpenAI動向] OpenAI、AIエージェントのブロック率を半減―ChatGPTが小売決済へ進出 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cd1JZV1RFLUpKNDVNT3BMTmFWUHdtc2dsbVFxS0IyU3JuMTZrZEtJTmYtOF8xVXJPZVgyV0NRTlhJQTZhWk9laDZsa0I3VVZENXMtTkxUcUsyRGpxSERDb1BsT3QtZ0ppcFF2MHVMbnhhaFR6?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ
+  https://zenn.dev/dmmdata/articles/d5992a0ac55087
+・[Zennトレンド] C# の object に不正な参照を格納したときの .NET GC の挙動
+  https://zenn.dev/aakei/articles/dotnet-invalid-object-reference
+・[Zennトレンド] 人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した
+  https://zenn.dev/bita/articles/5b4537891fd9cb
+・[Zennトレンド] E2EをAIに丸投げする前の整備
+  https://zenn.dev/levtech/articles/c022b2c9d5c019
+・[Zennトレンド] 『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊
+  https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday
+・[はてなブックマークIT] コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type
+  https://type.jp/et/feature/32323/
+・[はてなブックマークIT] 自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場
+  https://japan.cnet.com/article/35256459/
+・[はてなブックマークIT] 今すぐLeanを使ってください - Qiita
+  https://qiita.com/grandchildrice/items/d68fe6425f285f78b738]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-17.mp3" length="7514928" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 04:44:41 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-16 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-16 朝のAI・テックニュースラジオ
 
