@@ -1,7 +1,101 @@
 {
   "2026-12-16": {
     "title": "2026-12-16 朝のAI・テックニュースラジオ",
-    "description": "2026-12-16 朝のAI・テックニュースラジオ\n\n【主要AIサービス動向（候補素材）】\n・[OpenAI公式] The judgement bubble\n  https://openai.com/index/the-judgement-bubble\n・[OpenAI公式] Dynamic Weird Machine Programming\n  https://openai.com/index/dynamic-weird-machine-programming\n・[OpenAI公式] AI use is accelerating. So is the gap between companies.\n  https://openai.com/index/enterprise-ai-in-2027\n・[OpenAI公式] How Meesho lets AI clear low-risk pull requests\n  https://openai.com/business/customer-stories/meesho-code-review-codex\n・[Google AI公式] A more helpful creative agent in Google Flow\n  https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/\n・[Google AI公式] How Gemini 4 is helping scientists accelerate their research\n  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/\n\n【エンジニア・テック注目記事（候補素材）】\n・[Zennトレンド] useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう\n  https://zenn.dev/calloc134/articles/react-side-effect-patterns\n・[Zennトレンド] 新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長\n  https://zenn.dev/wn_engineering/articles/860ac6c7c92239\n・[Zennトレンド] 半年前からCrashlyticsをほぼ開かなくなった話\n  https://zenn.dev/kauche/articles/abd42586d7eff0\n・[Zennトレンド] プレゼンテーションの自己紹介に意図を持たせる\n  https://zenn.dev/knowledgework/articles/cdca056bf193c0\n・[Zennトレンド] Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1\n  https://zenn.dev/dataheroes/articles/8499a9eb0b1179\n・[はてなブックマークIT] 今すぐ Lean を使うのをやめてください - cannorin.net\n  https://www.cannorin.net/blog/2026-12-16-lean\n・[はてなブックマークIT] 確信した。「日本人はAIに対する考え方を間違えている」 - Qiita\n  https://qiita.com/stella44/items/e477bcd2042477273b66\n・[はてなブックマークIT] IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている\n  https://anond.hatelabo.jp/20261215161418",
-    "pubDate": "Wed, 16 Dec 2026 09:19:47 +0900"
+    "description": "2026-12-16 朝のAI・テックニュースラジオ\n\n【テキスト版（台本＆元記事一覧）】\nhttps://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html\n\n【主要AIサービス動向（候補素材）】\n・[OpenAI公式] OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”\n  https://openai.com/index/norad-tracks-santa-2026\n・[OpenAI公式] Meet Skydive\n  https://openai.com/index/meet-skydive\n・[OpenAI公式] Is insurance the answer?\n  https://openai.com/index/is-insurance-the-answer\n・[OpenAI動向] 【声でMacを操作】ChatGPT Skydiveとは？料金と使い方、活用事例を解説 - SHIFT AI\n  https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HNHZZQlNGLVVfbmxxNHdsTXhrZWphQXdPQ2JENmNma2NrdDlaTnBQMi1WeDJEakluM1JhSFN0TUNDZ0kwSHk4b2FB?oc=5\n・[OpenAI動向] OpenAI、27年早期IPO観測 成長戦略などに課題 - 日本経済新聞\n  https://news.google.com/rss/articles/CBMibEFVX3lxTE9FeUpka3MwbnFvOTIyZDQ0VGYwTDFsV1hULXczU1JfeHVxNFRKTWNtV2ZRSEYxME55SXd5aWNrVldOVW50c1htRkU2bmN2aFlROEN4MWtMZlUwaFItUUdQSUxDNW1JbWE5M1BIUg?oc=5\n・[OpenAI動向] ChatGPT、メール代行とMac操作を拡大 タブ統合で「作業するAI」へ - BigGo ファイナンス\n  https://news.google.com/rss/articles/CBMidEFVX3lxTE9ieWg0ZmRram9JYnpBYTY3SF9xZU1QZTlhNmFPbmtLMUw3NVR0YUJLS3RFeVpWeHI1ZlRzTUExMWpFUmpwczN4S3RIc01fRHJHRW83YmlybTZabTBQNEowcTYwRXVBSEVWQ1dvRE9pd3Nwckpr?oc=5\n\n【エンジニア・テック注目記事（候補素材）】\n・[Zennトレンド] Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る\n  https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2\n・[Zennトレンド] Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話\n  https://zenn.dev/kobao/articles/f94bc10f92f0ef\n・[はてなブックマークIT] Pull request artifacts are now in public preview\n  https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/\n・[はてなブックマークIT] Go Contributions in the LLM Era - The Go Programming Language\n  https://go.dev/blog/llm-era\n・[はてなブックマークIT] エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた\n  https://zenn.dev/softbank/articles/1ad6f9bea41ecc\n・[Hacker News] Protect Open Models. Protect Free Speech. Protect American Innovation\n  https://openintelligence.foundation/protect-open-models/\n・[Hacker News] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]\n  https://www.youtube.com/watch?v=1Lka-hNXP74\n・[Hacker News] Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out\n  https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "pubDate": "Wed, 16 Dec 2026 10:34:26 +0900",
+    "script_parts": [
+      "おはようございます。2026年12月16日、朝のAI・テックニュースラジオです。\n\n街路樹の葉もすっかり落ちて、肌を刺すような冷たい朝の空気が広がっています。私の愛犬、ダリとベティの2頭も、白い息を吐きながら元気に足音を響かせて前を歩いています。冬の澄んだ空気の中で歩く朝の散歩は、思考をクリアにするのに最適な時間ですね。\n\nこの番組では、毎朝の散歩や通勤のひとときに、激動するテクノロジーの最前線を整理してお届けしています。本日は前半パートとして、主要AIサービスの最新動向を定点観測する定点監視ニュースをお送りします。そして後半では、エンジニアやテック界隈で今まさに議論を呼んでいる注目の技術トレンドや現場の話題を深掘りしていく予定です。どうぞ最後までゆったりとお付き合いください。\n\nそれでは早速、前半の主要AIサービス定点監視に入りましょう。本日は、AIが画面の向こうでテキストを返すだけの存在から、私たちのコンピュータを直接操作する実務エージェントへと決定的な舵を切った、非常に密度の濃いニュースが揃っています。\n\nまずはGoogle、Geminiの動向から見ていきましょう。\n本日、最も注目すべき動きは、意思決定に特化した新モデル、Gemini Decision 2の正式発表です。前世代から意思決定指数が79点へと大きく引き上げられ、特筆すべきはAPIの応答遅延がわずか120ミリ秒に短縮された点です。従来の推論処理と比較して処理時間は約4割も削ぎ落とされており、それでいて利用料金は完全に据え置きとなっています。\n\nこれが何を意味するのかと言いますと、AIに長文を書かせるのではなく、大量のデータから次に取るべき行動を瞬時に判断させるワークフローにおいて、圧倒的な速度向上がもたらされるということです。例えば、監視システムにおける異常値の検知と初動対応、あるいは複雑な業務フローの自動ルーティングなど、ミリ秒単位の判断速度が求められるバックエンド処理で劇的な威力を発揮します。\n\nさらにGoogleは、デスクトップ環境への攻勢も強めています。macOS向けのデスクトップアプリにおいて、画面を見てマウスやキーボードを操作するComputer Use機能を無料で開放しました。加えて、音声対話機能であるGemini Liveがエージェントタスクに対応し、ユーザーが音声対話を終えた後も、指示された調査やファイル整理などの作業をバックグラウンドで黙々と継続できるようになりました。手元で指示を出したら会話を切り、あとはAIが裏でMacを動かして仕事を終わらせておく、そうした映画のような作業風景が、無料のアカウントでも日常のものになりつつあります。\n\n続いて、このGoogleの動きに真っ向から対抗する形となったOpenAI、ChatGPTの動向です。\nOpenAIは本日、Macの画面をリアルタイムで視覚認識し、音声やテキストの指示に従って直接操作を代行する新機能、Skydiveを正式に発表しました。\n\nこのSkydiveは、まさに作業するAIへの転換を象徴する機能です。これまでのチャットUIでは、プロンプトを打ち込んでテキストの回答を受け取り、それを人間が手作業でソフトウェアに貼り付ける必要がありました。しかしSkydiveでは、ChatGPT自身がMac上のブラウザやスプレッドシート、メールクライアントを直接見ながら、ユーザーと声で確認を取り合いつつ作業を代行します。例えば、この未返信メールの要点をまとめて返信ドラフトを作り、スケジュール帳の空き状況と照合してカレンダーに登録しておいて、といった複合的な操作を、声で指示を出しながら横で進めてもらうことが可能になります。\n\nこれに合わせてOpenAIは、これまで分かれていたチャット画面とワークスペース画面のタブを統合しました。即時推論レベルでのテキストチャットは引き続き無制限で提供しつつ、対話の延長線上でシームレスにデスクトップ操作やメール代行へと移行できるインターフェースへと一本化されています。\n\nまた、ビジネス面の報道として、日本経済新聞などがOpenAIの2027年早期のIPO観測を報じています。巨額の開発投資を続ける中で、収益性の確立と自律型エージェントの商用展開が急務となっており、今回のSkydiveの投入も、単なるおしゃべりAIから確固たる生産性ツールへの脱皮を急ぐ企業姿勢の表れと言えるでしょう。\n\n次に、AnthropicとClaudeの動向に目を向けましょう。\nAnthropic陣営では、エンタープライズ領域における実務統合が一段と深まっています。セールスフォースがClaudeとの連携機能を正式版としてローンチしました。これまで検証段階にあった営業支援にとどまらず、マーケティングの販促施策の立案や、複雑な見積もり業務の自動生成まで適用範囲が大きく拡大されています。\n\nClaudeが強みとする長文コンテキストの正確な把握能力と、高い安全性基準が、大企業の基幹システムにおいて実務に耐えうる知能として評価された形です。一方で、パーソナルな領域でも面白い動きがあり、言葉で頼むだけでスマートフォンのホーム画面に配置する専用ウィジェットを自動生成してくれる新機能など、日常のツール作成を手軽にする試みも進んでいます。\n\nまた、Anthropicは独自のリサーチとしてAnthropic経済指数を発表しました。AI導入が進む上位層では業務の生産性が6ポイントも加速している一方で、その効率化の果実がまだ一般的な労働者の賃金上昇には十分に届いていないという、マクロ経済的な課題を浮き彫りにしています。AIがもたらす構造変化を冷静に見つめる、Anthropicらしい視点と言えます。\n\n最後に、NotionとApple Intelligenceについてです。\nNotionについては、パートナー企業による業務特化型エージェントの構築事例などが複数見られるものの、本日はプラットフォーム本体に関する大きな公式アップデートの発表はありませんでした。\nまた、Apple Intelligenceにつきましても、HomePodソフトウェアの最新版で音声機能の微調整が行われた程度で、基幹的なメジャーアップデートや新たな機能拡張は見当たらない状況です。こちらは年末から来年にかけての次期OS展開を静かに待つ段階と言えそうです。\n\nここまで前半として、主要AIサービスの最新動向を整理してお伝えしました。\nGoogleとOpenAIが、奇しくも同じタイミングでmacOS上のデスクトップ操作、つまりComputer Useの主導権争いを本格化させてきた点は、本日の極めて象徴的な出来事です。AIはもはや画面の中で言葉を交わす相談相手ではなく、私たちのパソコンのキーボードとマウスを共有する作業パートナーの領域へ完全に足を踏み入れました。\n\nそれでは、朝のAI・テックニュースラジオ、前半の定点監視パートはここまでとなります。\n冷たい風がダリとベティの毛を揺らしていますが、2頭とも元気に足を進めています。皆さんも足元に気をつけながら、心地よい歩調を保ってくださいね。\n\nこの後は後半パート、エンジニア・テック界隈の注目トレンドをお届けします。どうぞそのままお聴きください。",
+      "ここからは後半、エンジニア・テック界隈の注目記事を見ていきましょう。開発現場のリアルな知見から、海外で議論を呼んでいる最新の話題まで、今朝も示唆に富むトピックを厳選してお届けします。\n\nまず最初の話題は、技術情報共有サービスZennで大きな反響を呼んでいる個人開発者の体験談です。タイトルは、Claude Codeに作らせた300のボット、運用したら一週間で一千万負けた話、という非常に生々しい記事です。\n\nこの記事は、昨今急速に実用度を高めているコーディングAIエージェント、とりわけアンソロピックのClaude Codeなどを駆使して、暗号資産や株式の自動売買ボットを300体も一気に自動生成させ、実際のマーケットで運用したという実験の記録です。AIに戦略の考案からバックテスト、実装までを自律的に行わせ、過去データ上では極めて優秀な成績を収めるボット群を構築できたため、満を持して実資金を投入したところ、わずか1週間で1000万円という手痛い損失を被った顛末が赤裸々に語られています。\n\nなぜこの記事がこれほど注目されているかと言えば、AIエージェントの爆発的な生産性と、現実世界の複雑さのギャップを痛烈に示しているからです。AIは指示を与えれば、過去の相場データに完璧に適合した、いわゆる過剰最適化、オーバーフィッティングを起こした取引ロジックをいくらでも量産できてしまいます。しかし実際の市場では、取引時の価格ズレであるスリッページや流動性の枯渇、相場の急変といった予測不能な事象が日常的に発生します。\n\n私たちがここから得られる教訓は、LLMエージェントを使えばコードの大量生産は容易になるものの、それを現実のシステムに組み込む際には、ガードレールやリスク管理、モニタリングの設計を人間がどこまで綿密に作れるかが生命線になるということです。生成AI時代の自動化に潜む落とし穴として、開発に携わる方にはぜひ一読をおすすめしたい記事です。\n\n続いて2本目の記事もZennから、開発ドキュメント運用の現場を救う実践的な技術記事です。タイトルは、Playwrightで操作マニュアルを自動生成する、実装編です。\n\nWebアプリケーションを開発していると、画面のボタンの文言や配置を1箇所変更しただけで、アプリ内のヘルプテキスト、操作マニュアルのMarkdown、そして画面キャプチャの画像の3箇所が同時に古くなってしまうという問題によく直面します。この修正作業は撮り直しや書き直しの手間が大きく、結果としてマニュアルの陳腐化を招きがちです。この記事では、WebのE2Eテスト自動化ツールとして広く普及しているPlaywrightを活用し、この問題を根本から解決する仕組みを提案しています。\n\n具体的には、TypeScriptで画面の操作フローと説明文という単一の内容定義を1つ書くだけで、そこからアプリ内ヘルプ、Markdown形式の手順書、さらには赤枠や番号の注釈がついたスクリーンショットの3つを完全自動で生成します。撮影したい画面の状態はURLパラメータなどで決定論的に再現し、Playwrightで自動撮影した画像の上にCanvasなどで注釈を重ねていく設計をとっています。\n\n注目すべきポイントは、Playwrightの標準機能に頼るだけでなく、画像差分判定のノイズを抑える自前の工夫や、ドキュメントの信頼できる唯一の情報源をコードとして管理する思想です。テストツールをテスト目的だけに留めず、開発プロセス全体の効率化へと応用する発想は、フロントエンド開発者にとって大変参考になる知見と言えます。\n\n続いて3本目は、はてなブックマークのテクノロジー枠で話題を集めているGitHubの最新アップデート情報です。GitHubは、プルリクエスト・アーティファクツ機能のパブリックプレビューを開始したと発表しました。\n\nこれまでGitHubのプルリクエストは、コードの差分であるdiffと、テキストベースのコメントのやり取りが中心でした。フロントエンドのビルド結果やパフォーマンステストのレポート、UIコンポーネントの動作デモなどを確認したい場合、レビューコメントに長いログを貼り付けるか、外部のホスティング環境にリンクを飛ばす必要がありました。今回プレビュー公開された機能では、プルリクエストに新しくアーティファクトという専用のタブが追加され、分析結果やインタラクティブなデモ、テストエビデンスを直接添付できるようになります。\n\nこの機能がなぜ注目されているかというと、CI/CDパイプラインや昨今急増しているAIエージェントとの連携が劇的にスムーズになるからです。例えば、AIエージェントがコード修正のプルリクエストを作成した際、単にコードを投げるだけでなく、修正前後のビジュアル比較やパフォーマンステストのグラフをこのタブに自動で添付できるようになります。\n\nエンジニアにとっては、レビューの体験が「差分のテキストを読む作業」から「動的なエビデンスを視覚的に検証する作業」へと進化していくことを意味しています。チーム開発のレビュー速度と品質を大きく向上させる機能として、今後の正式リリースが待ち望まれます。\n\n続いて4本目は、プログラミング言語Goの公式ブログから、LLM時代におけるOSSへの貢献をテーマにした論考です。タイトルは、Go Contributions in the LLM Era、LLM時代におけるGoへのコントリビューションです。\n\n今年に入り、生成AIのコーディング能力が飛躍的に向上したことで、オープンソースプロジェクトには大きな変化が訪れています。誰でも手軽にコードを生成できるようになった結果、Go言語のリポジトリにも、AIが生成したプルリクエストが大量に送られてくるようになりました。しかし、その多くは送信者自身がコードの意味や影響範囲を十分に理解しておらず、品質が低かったり、ドキュメントの文面を無意味に書き換えるだけのスパム的な内容だったりして、メンテナーのレビュー負担を激増させています。\n\nこれを受けてGoチームは公式のスタンスを表明しました。GoチームはAIの利用そのものを否定するわけではありませんが、コントリビューターに対して、提出するすべてのコードやドキュメントについて自分自身で完全に理解し、責任を持つことを明確に要求しています。もし送信者がコードの挙動を説明できなかったり、AIに丸投げしただけと判断されたりした場合は、即座にレビューを拒絶し、プルリクエストをクローズする方針を示しました。\n\nこの発表は、AI時代のエンジニアのあり方に鋭い問いを投げかけています。コードを書くこと自体のコストがゼロに近づいた今、エンジニアに真に求められているのは、生成されたコードの妥当性を精査し、その設計と品質に対して説明責任を果たす力です。OSSにコントリビューションする際のマナーとしてはもちろん、自社のチーム内でAIコードをどうレビューすべきかを考える上でも、必読のガイドラインと言えます。\n\n続いて5本目は、プロダクトマネージャーとエンジニアの協調に関する人気記事です。ソフトバンクのプロダクトマネージャーである中村友哉氏が執筆された、エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた、というnoteの記事です。\n\n著者は社内で生成AIやRAG関連のプロダクト開発を率いるPdMですが、非エンジニアやビジネス寄りの立場から開発チームに関わる中で、エンジニアとの信頼関係構築に課題を感じていました。そこで中村氏は、自らAWSなどのクラウドインフラを含めたシステム構成図を泥臭く書き起こすという挑戦を始めました。データの流れやコンポーネントの依存関係を可視化し、エンジニアと一緒に図を囲んで議論を重ねたのです。\n\nこの記事がエンジニアとPdM双方から絶賛されているのは、職種間の壁を越えるための極めて実践的なアプローチが描かれているからです。PdMがシステムのアーキテクチャや非機能要件を共通言語であるシステム構成図として理解することで、無茶な仕様変更が減り、技術的負債への理解が深まり、開発工数の見積もりに対する納得感が劇的に高まったと報告されています。\n\nエンジニアから信頼されるためには、完璧なコードを書ける必要はありませんが、技術の裏側にある構造をブラックボックスにせず、理解しようと歩み寄る姿勢が不可欠です。プロダクト開発に関わるすべての方にとって、職種を超えたチームビルディングの素晴らしい手本となる内容です。\n\nそして本日最後、6本目の話題は、海外の技術者コミュニティHacker Newsで激しい議論を巻き起こしている技術倫理のニュースです。家電やディスプレイの厳密な客観テストで世界的に信頼されている検証メディア、Rtingsが、自社名が直接書き込まれたテレビのファームウェアを発見したと発表しました。\n\n事の発端は、Rtingsが特定の市販テレビの挙動を検証していた際、測定用のテストパターンを表示したときだけ、通常ではあり得ないほど画面の輝度や色精度が不自然に跳ね上がる現象に気づいたことです。不審に思ったエンジニアがテレビのファームウェアをリバースエンジニアリングして解析したところ、なんとコードの中にRtingsというメディア名や、彼らがテストで使用する特定の測定ウィンドウのサイズを検知する条件分岐がそのままハードコードされていたことが判明しました。\n\nつまり、測定サイトのテスト環境を検知したときだけ意図的にパフォーマンスを偽装し、レビューサイトのスコアを不正に吊り上げるチートコードが組み込まれていたわけです。過去にもスマートフォンのベンチマーク不正や自動車の排ガス不正が問題になりましたが、全く同じ構造がディスプレイ業界でも白日の下に晒された形です。\n\nこのニュースは、エンジニアリングにおける指標の測定と倫理について重い教訓を与えています。特定のテストベンチマークや評価指標を目標に設定すると、その指標自体をハックして見かけ上の数値を良くしようとする圧力が生じるという、いわゆるグッドハートの法則の典型例です。AIモデルの性能評価から社内の開発メトリクスに至るまで、私たちが日々扱っている評価指標が本当に本質的な価値を捉えているのか、改めて襟を正して見つめ直す必要があると言えるでしょう。\n\n以上、今朝のエンジニア・テック注目トレンドをお届けしました。自動化の光と影、開発プロセスの進化、そして技術に向き合う倫理観まで、深く考えさせられるトピックが揃っていましたね。皆さんの日々の開発や意思決定のヒントになれば幸いです。\n\nそれでは、今日も安全で実りある一日をお過ごしください。お相手はラジオキャスターでした。",
+      "Ch1 朝のAI・テックニュースラジオ、そろそろお別れの時間です。\n\n今朝は、OpenAIによるMacのリアルタイム操作機能「Skydive」の発表や、チャットとワークの統合、そしてセールスフォースとClaudeの本格連携など、AIがいよいよ「対話する存在」から、私たちの代わりに画面を操作し、実務をこなす「労働のパートナー」へとシフトしていく大きな転換点を実感するニュースが並びました。\n\nここで少し視野を広げてみたいと思います。AIが自らPCを操作し、人間のようにクリックや入力を行う「UI（ユーザーインターフェース）の操作」という文脈。これは、歴史的に見ると、コンピューターの進化の「逆回転」のようでもあり、非常に面白い現象です。\nコンピューターの黎明期、人間はコマンドラインという厳密な「言葉」で機械を操作していました。それがグラフィカル・ユーザー・インターフェース、いわゆるGUIの発明によって、私たちは「視覚的なアイコン」をクリックして直感的に操作するようになりました。そして今、AIの登場によって、私たちは再び「言葉」だけでPCを操作する時代へと回帰しようとしています。ただ、かつてのコマンドラインと違うのは、機械側の知性が劇的に向上したことで、人間が細かい構文を覚える必要がなくなったという点です。かつての「人間が機械の言語に合わせる世界」から、「機械が人間の言語と意図を解釈して、GUIを直接叩く世界」へ。技術の円環の妙を感じずにはいられません。\n\nさて、新しい技術が怒涛のように押し寄せる時代ですが、だからこそ、時々はスクリーンから目を離して、五感で感じる時間を大切にしたいものです。\n\n今日の番組を終えたら、私は愛犬のベティと、そして相棒のダリと一緒に、少し冷えた朝の空気の中を散歩してこようと思います。皆さんも、温かいコーヒーでも片手に、心地よい朝のひとときをお過ごしください。\n\nここまでのお相手は、私、[キャスター名]でした。\nそれでは、また次回の放送でお会いしましょう。いってらっしゃい。"
+    ],
+    "ai_articles": [
+      {
+        "source": "OpenAI公式",
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "link": "https://openai.com/index/norad-tracks-santa-2026"
+      },
+      {
+        "source": "OpenAI公式",
+        "title": "Meet Skydive",
+        "link": "https://openai.com/index/meet-skydive"
+      },
+      {
+        "source": "OpenAI公式",
+        "title": "Is insurance the answer?",
+        "link": "https://openai.com/index/is-insurance-the-answer"
+      },
+      {
+        "source": "OpenAI動向",
+        "title": "【声でMacを操作】ChatGPT Skydiveとは？料金と使い方、活用事例を解説 - SHIFT AI",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HNHZZQlNGLVVfbmxxNHdsTXhrZWphQXdPQ2JENmNma2NrdDlaTnBQMi1WeDJEakluM1JhSFN0TUNDZ0kwSHk4b2FB?oc=5"
+      },
+      {
+        "source": "OpenAI動向",
+        "title": "OpenAI、27年早期IPO観測 成長戦略などに課題 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FeUpka3MwbnFvOTIyZDQ0VGYwTDFsV1hULXczU1JfeHVxNFRKTWNtV2ZRSEYxME55SXd5aWNrVldOVW50c1htRkU2bmN2aFlROEN4MWtMZlUwaFItUUdQSUxDNW1JbWE5M1BIUg?oc=5"
+      },
+      {
+        "source": "OpenAI動向",
+        "title": "ChatGPT、メール代行とMac操作を拡大 タブ統合で「作業するAI」へ - BigGo ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ieWg0ZmRram9JYnpBYTY3SF9xZU1QZTlhNmFPbmtLMUw3NVR0YUJLS3RFeVpWeHI1ZlRzTUExMWpFUmpwczN4S3RIc01fRHJHRW83YmlybTZabTBQNEowcTYwRXVBSEVWQ1dvRE9pd3Nwckpr?oc=5"
+      },
+      {
+        "source": "OpenAI動向",
+        "title": "OpenAI、ChatGPTのChatとWorkを統合 ――推論レベル「即時」ではテキストチャットが引き続き無制限 - gihyo.jp",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tY05YQk5fWVZSLU9GQWdXeUdHd01RU1ZkRUE0OW1ydFVPZzUwQmVrVWVlNVZaNFA1TlAyaHNuUTQ4ZklzX2UwdG94amtTVkpvYUZxVFZpNy0tNUxJWk1JTmJQQ2ViaHBLMlhJVlZRSQ?oc=5"
+      },
+      {
+        "source": "Anthropic・Claude動向",
+        "title": "セールスフォース、Claude連携を正式版に 営業だけでなく販促や見積もり業務も対象（ビジネス＋IT） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLThwOGNkbDhlNDBoVWJPU09uYlJHc3lTWFVINDFOVDViMHFIdzBMX25fckpUc3FCRlJnMEZSYjhYeXVpUnhOczBER0N6NkFfaXFQVXplUDY5SG1hNE9DRjBueTdKcHFqLTY0dm5jZU1CclNtU3Vrc0IwQjZWbW9WYnVrOWk4em1MVVhnZ053?oc=5"
+      }
+    ],
+    "tech_articles": [
+      {
+        "source": "Zennトレンド",
+        "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
+        "link": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2"
+      },
+      {
+        "source": "Zennトレンド",
+        "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
+        "link": "https://zenn.dev/kobao/articles/f94bc10f92f0ef"
+      },
+      {
+        "source": "はてなブックマークIT",
+        "title": "Pull request artifacts are now in public preview",
+        "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+      },
+      {
+        "source": "はてなブックマークIT",
+        "title": "Go Contributions in the LLM Era - The Go Programming Language",
+        "link": "https://go.dev/blog/llm-era"
+      },
+      {
+        "source": "はてなブックマークIT",
+        "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+        "link": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+        "link": "https://openintelligence.foundation/protect-open-models/"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "link": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+        "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
+      }
+    ]
   }
 }
