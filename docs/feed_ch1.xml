@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-18 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-18 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] Global post-election report
+  https://openai.com/index/global-post-election-report
+・[OpenAI公式] PerfectTed is making AI everyone’s advantage
+  https://openai.com/business/customer-stories/perfectted
+・[Google AI公式] Introducing EmbeddingGemma for Biomedicine
+  https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+・[Google AI公式] Try the new Google Finance app on iOS for real-time market data and instant insights.
+  https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+・[Google AI公式] What artists taught us about creative tools in 2026
+  https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
+・[OpenAI動向] OpenAIが警鐘を鳴らす暗黙の合意、人類はなぜ「AIに主導権を明け渡そう」としているのか - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbTBSWDZoa1pzcDJKSHJsSnd0OFJKQkJ0NlJlVUR3Y2pZMVJCTkpJUEpkdFhHNUthQU1BNl9XTXpJZzNJdWpiUlBlX3RsTmFWdmI0dVE3cjFWRzJqTGJuRDNfWG5CWGJvTFNGblpOekdkaFFiRWlmVWh0WjJQcFE?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] その個人情報、手放せます。住所を持たずに配送できる設計
+  https://zenn.dev/pandanoir/articles/payment-token-official-name
+・[Zennトレンド] Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける
+  https://zenn.dev/mattn/articles/64c542ce84e5db
+・[Zennトレンド] 自作RDBで学ぶストレージ管理
+  https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management
+・[Zennトレンド] HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと
+  https://zenn.dev/aishift/articles/4cca1dab7c3ee6
+・[Zennトレンド] Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで
+  https://zenn.dev/layerx/articles/be5fd4f2b8914d
+・[はてなブックマークIT] AI駆動開発実践ガイドブック
+  https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf
+・[はてなブックマークIT] Rex というターミナルが最高だった
+  https://tellme.tokyo/post/2026/12/16/rex/
+・[はてなブックマークIT] AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁
+  https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-18.mp3" length="7518960" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 04:46:32 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-17 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-17 朝のAI・テックニュースラジオ
 
