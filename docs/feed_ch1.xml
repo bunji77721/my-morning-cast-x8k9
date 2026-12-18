@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-19 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-19 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] How we built Intelligent UI in ChatGPT
+  https://openai.com/index/how-we-built-intelligent-ui
+・[OpenAI公式] Introducing GPT-Live-1.2 with full-duplex video
+  https://openai.com/index/introducing-gpt-live-1-2
+・[OpenAI公式] Market beyond your means
+  https://openai.com/index/market-beyond-your-means
+・[OpenAI動向] OpenAIのChatGPT音声モード、ライブ映像に対応 15種類の音声を追加 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE1nMFdmMGZzaWNsMFg5OVc2SnlfMUNreFlwQW1pSGlIWUJtSnVmRXVYdkNZdVp5ejRNekc3WFRhRXZ0am5ZNTIwNS1BelRGU1I1aTg3dnFWNUxNbFFRUEoxMThBRkcyVXBBSC1vWGl6MkxMcHNI?oc=5
+・[OpenAI動向] freee、ChatGPTと会話しながら帳簿を作れる新機能 「Dots」にも対応 - CNET Japan
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QU3RyYWZXQ3lQR2trMmN3X2p4VVZNdENBMUR2WTRzX21rS25wbTlrSXBIVHI0WHh0QXJvaEwwX3VPUEZGanNsZWoxX1ZSeVE4Y2c?oc=5
+・[OpenAI動向] OpenAI、初の「公益インパクトレポート」を公開 週12億人超が利用、9割超は無料 - ビジネス+IT
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tTXM5WWhKU05FQ1B3cGkzYk0tN1J2blVzeEVGWFp6VVZHQkFZbGNaMGx2SkZfNWpQblZZS0VCdGZ0YXI1cWg1WndENnFJT3JNdkhv?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] Rustでホットリロードを実現する仕組みを追う
+  https://zenn.dev/uniquevision/articles/e1509097c79e8d
+・[Zennトレンド] エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？
+  https://zenn.dev/karamage/books/bd6fad78f81c42
+・[Zennトレンド] Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった
+  https://zenn.dev/atamaplus/articles/04f7cca0ef37b0
+・[Zennトレンド] AI駆動開発の認知負荷を下げるために自分がやっている工夫
+  https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips
+・[Zennトレンド] ECS Fargate の踏み台に移行した話
+  https://zenn.dev/levtech/articles/99358abbdbb87f
+・[はてなブックマークIT] 2026年のローカルLLMまとめ - きしだのHatena
+  https://nowokay.hatenablog.com/entry/2026/12/18/030822
+・[はてなブックマークIT] 1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を
+  https://ascii.jp/elem/000/004/462/4462158/
+・[はてなブックマークIT] JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中
+  https://internet.watch.impress.co.jp/docs/news/2166125.html]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-19.mp3" length="7487568" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 04:51:35 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-18 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-18 朝のAI・テックニュースラジオ
 
