@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-20 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-20 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] Staying in the loop: Measuring human oversight of agent-mediated AI research
+  https://openai.com/index/human-oversight-of-ai-research
+・[Google AI公式] Google’s 2026 year in review: Research breakthroughs for the agentic era
+  https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
+・[OpenAI動向] 小規模な資産管理会社における ChatGPT、Codex、dot の活用法 - OpenAI
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxQanlIVmZBTUIzNWUzTVAweUN6Q1hsc2kyYmNOZWZET2xwV1hPUFZidlFyQm9JcGU3b0R5YjdtQ2xEejR6dTFKRkxJQkZHZDhKa0QzQXNndVhsN2ZhZ19uWUFyU1VyRnlkVnNFQVN1UTZSdlBjVGE3aExqc0haUUZfZkxWQ1E1Zw?oc=5
+・[OpenAI動向] OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 - ITmedia
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE8teWc2MWhBeHRlcmRmRnM3WFFLUnZEQVhuSEkxQ0tNVkRGNEl4MDhrU1hxRVY4bFZ5bnFhbzVudEp2Zkh5THhFTjM2RGJUcjJmc2JjU1gySUNZQlYycTItVXlnVEdHakhMckE?oc=5
+・[OpenAI動向] 話題のチャットボット「ChatGPT」から期待される防災DX - リスク対策.com
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVlhaRlhxMjQ5VHozRk1jeEZja1BsQzBvdjl6ZTlSZU96dEczVVl5MjUwcnIyUFZ2RnkwVnhwTHp0REFoeGRJeFl4Sng2anppSFVmMVJHZVlpamNUc1E?oc=5
+・[OpenAI動向] Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携 - Gizmodo
+  https://news.google.com/rss/articles/CBMicEFVX3lxTE1jXzJsTWVQdUlsaHloZHpYN0dkMzN5b2k2azlQMnA1UEJ4VkRLWm1iRmc0OFlHRkQ1eFVjcU1UOGlQODFCMk9JcEJwWmJkcVZnY0diMkF4Rm16SXRYdGdDelRhTzdUeEc5WkZmSzFFMm0?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] Ceph から学ぶストレージ入門
+  https://zenn.dev/r4ynode/articles/ceph-storage-intro
+・[Zennトレンド] 人に見せるREADMEをもっとリッチにしよう
+  https://zenn.dev/9me/articles/a56f10b524878f
+・[Zennトレンド] Unityでニューラルシェーディングを実装してみた
+  https://zenn.dev/romgameclient/articles/f5058db7c280d6
+・[Zennトレンド] Nano Banana 3のレイヤーでLive2Dバ美肉
+  https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku
+・[Zennトレンド] VPNをプロトコルレベルで理解する
+  https://zenn.dev/gorugoo/articles/fe963211a08f90
+・[はてなブックマークIT] 「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞
+  https://exawizards.com/column/ai-trend/news-12-19-2026/
+・[はてなブックマークIT] Webアプリにすぐ組み込める小さな音声合成モデルを作りました！
+  https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/
+・[はてなブックマークIT] AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース
+  https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-20.mp3" length="7819488" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 04:38:55 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-19 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-19 朝のAI・テックニュースラジオ
 
