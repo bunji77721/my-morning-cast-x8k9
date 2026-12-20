@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-21 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-21 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI動向] マウス以来の新たなPC操作方法、OpenAI「Skydive」 - 株式会社エクサウィザーズ
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kSDl4bGc2X1M2T3pINTJ5Y2lJaGxneGQ3SEtxSFJVVUxnSXJGbHF4U1ZUSkFzYUJ6Q3RRSVlrWWR3Q2RCQVViVTdRQUpoaE4wQWJiZEJlTHJhUzRzRzIwZWhNSFlvQQ?oc=5
+・[OpenAI動向] Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rd2dGdkpqQkFUZGMxd2Z3blpvMmYtcWJpMTVvb1JxdFdGazR6QTN1WFZRcUE0UTZnal9ELU5lWWxqRGdnbGluQWlod3AteldTbWc4ZzBKZGJyM2p0TGkwSUlXYll1WkdaS010SlU3YkJlUjBibFgxOUFHTzRvVWc?oc=5
+・[OpenAI動向] OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開 - ビジネス+IT
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5
+・[OpenAI動向] OpenAIの896ページ数学論文がビットコインのセキュリティ警報を引き起こすも、鍵の解読は確認されず - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE0ySUlvLU1qaHZrTERBdDFOMEVCenM0c2FYMHIyUHJlWVI1d0YtUC1iN3hqSWpVdWlMbU1EV0gwbWF3ZmIxN2ljRWk4cFF5WmtRSlJFa0RoVW1nUlYtRDJ3aDl4NnpmMlRSR1RCVU15Wklvclpz?oc=5
+・[Anthropic・Claude動向] 「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1aN0pLU0hVdE9pM2g4WGZ5cFdGZTlmOG5GeUtFLWFtakRjbUI0cS04bVpoc1FscWE2RDVTVWVBTjFVenI2X0JCNlVfdjBJZC1nY2d1NTRGdzBVLTQ3TVlYVmZEOWYxRUxzY0FlODcyaW0xS092bUhxMkxMdW90UkE?oc=5
+・[Anthropic・Claude動向] Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も - ITmedia
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] Authorization: Bearer を書くのをやめて、DPoPを使おう
+  https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer
+・[Zennトレンド] Anthropic が発表した新言語 Rattle が気になったので覗いてみた
+  https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061
+・[Zennトレンド] RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40
+  https://zenn.dev/bpf/articles/c226ce9dea6851
+・[Zennトレンド] 複数プロジェクトを並行で回すときに意識していたこと
+  https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c
+・[Zennトレンド] ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）
+  https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1
+・[はてなブックマークIT] 2026 年に読んでよかった本
+  https://azukiazusa.dev/blog/books-i-liked-in-2026
+・[はてなブックマークIT] 仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）
+  https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison
+・[はてなブックマークIT] 出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ
+  https://togetter.com/li/2786760]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3" length="6293088" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 04:50:38 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-20 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-20 朝のAI・テックニュースラジオ
 

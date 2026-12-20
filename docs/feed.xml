@@ -8,6 +8,17 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-21 朝のYouTube AIラジオ（全1本）</title>
+      <description><![CDATA[2026-12-21 朝のYouTube AIラジオ（全1本）
+
+【昨日の新着ピックアップ動画】
+・40歳からのAI活用塾：AIボイスで子供の声はダメ #shorts
+  https://www.youtube.com/shorts/I4DT3lMzDrM]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-21.mp3" length="3403008" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 04:53:22 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-20 朝のYouTube AIラジオ（全5本）</title>
       <description><![CDATA[2026-12-20 朝のYouTube AIラジオ（全5本）
 
@@ -87,35 +98,28 @@
       <description><![CDATA[2026-12-15 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3" length="8797824" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:45:53 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 04:53:22 +0900</pubDate>
     </item>
     <item>
       <title>2026-12-14 朝のYouTube AIラジオ</title>
       <description><![CDATA[2026-12-14 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-14.mp3" length="11370240" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-14.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:45:53 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 04:53:22 +0900</pubDate>
     </item>
     <item>
       <title>2026-12-13 朝のYouTube AIラジオ</title>
       <description><![CDATA[2026-12-13 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-13.mp3" length="11796624" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-13.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:45:53 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 04:53:22 +0900</pubDate>
     </item>
     <item>
       <title>2026-12-11 朝のYouTube AIラジオ</title>
       <description><![CDATA[2026-12-11 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-11.mp3" length="11970720" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-11.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:45:53 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-10 朝のYouTube AIラジオ</title>
-      <description><![CDATA[2026-12-10 の朝のYouTubeブリーフィング]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-10.mp3" length="11082096" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-10.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:45:53 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 04:53:22 +0900</pubDate>
     </item>
   </channel>
 </rss>
