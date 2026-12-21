@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-22 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-22 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] Introducing OpenAI Voyager
+  https://openai.com/index/voyager
+・[OpenAI公式] GPT-Ada helps physicists make progress on decades-old problems
+  https://openai.com/index/gpt-ada-physics
+・[OpenAI公式] The next generation of game development
+  https://openai.com/index/next-generation-game-development
+・[OpenAI動向] 次世代のゲーム開発 - OpenAI
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9YT2NUYnEwY2QzTG04VnVRZDZsWFExNDhnZ0E2SzdDY19tanlSODJuUDh6V3o0Ni1WR2pHTmhUR0p3Z3AteUxJU0tUVXNxTG1OOS1TM2x2QXkybHZ1ZUdrbVJXVEdldlBzSW1TbHVOVFktZw?oc=5
+・[OpenAI動向] OpenAI、GPT-Adaを先頭に企業選抜型の早期アクセスプログラム「Voyager」を開始 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Wjc5bUJENGM4N09yZ25qRXpBOFdkeTVrTENjMmhsTlYzeFI2UGVreTJmbHVwdVphbkNxeWRMazlnYnFHOENCRHRoZHk1c2gtdTNHTEpWMWtHbzl3bEI2V1JVaElEeHprWjZjTndlNUowemVj?oc=5
+・[OpenAI動向] OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に - ITmedia
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1JQUhCWTUwVUhIT1VacWJrWTdyc01qcnZqaHBOVC10cjRKM1g4NndPNHNvNWhub2Zid2owU1lJYUJGdElrdFlDMkVCQjRKa0pxY3k4OG8wMWZEcDZVZERpVnNlVXM1Vk5VeGc?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] WebブラウザでNostrのタイムラインを高速に読み込むための工夫
+  https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2
+・[Zennトレンド] Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --
+  https://zenn.dev/rikitoro/articles/2b9c75102b4ca9
+・[Zennトレンド] 現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ
+  https://zenn.dev/tanukiring/articles/80e320929ca19a
+・[Zennトレンド] プロダクトエンジニアは、どこまで仕様を決めていいのか
+  https://zenn.dev/moshjp/articles/588e00d307a531
+・[Zennトレンド] 脆弱性対応を自律的に行うSecurity Factoryを構築する
+  https://zenn.dev/ubie_dev/articles/38c9bbda6bac75
+・[はてなブックマークIT] ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39
+  https://note.com/howdy39/n/n03edc0e3f608
+・[はてなブックマークIT] Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成
+  https://forest.watch.impress.co.jp/docs/news/2166414.html
+・[はてなブックマークIT] 仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog
+  https://developers.cyberagent.co.jp/blog/archives/68521/]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-22.mp3" length="8537472" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-22.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 04:51:39 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-21 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-21 朝のAI・テックニュースラジオ
 
