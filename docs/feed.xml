@@ -8,6 +8,25 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-24 朝のYouTube AIラジオ（全5本）</title>
+      <description><![CDATA[2026-12-24 朝のYouTube AIラジオ（全5本）
+
+【昨日の新着ピックアップ動画】
+・40歳からのAI活用塾：ChatGPTの毎日の使いどころ｜超入門のまとめと今日からやること【ChatGPT超入門 #15】
+  https://www.youtube.com/watch?v=o4aHPFWteSc
+・40歳からのAI活用塾：ChatGPTの個人情報と学習の設定｜安全に使うための初期設定【ChatGPT超入門 #14】
+  https://www.youtube.com/watch?v=G2M-6rGfjsg
+・40歳からのAI活用塾：ChatGPTのメモリと一時チャット｜覚えさせる・覚えさせない設定【ChatGPT超入門 #13】
+  https://www.youtube.com/watch?v=htnLeBWbbXI
+・40歳からのAI活用塾：ChatGPTのチャット整理とプロジェクトの使い方｜検索・名前の変更・削除【ChatGPT超入門 #12】
+  https://www.youtube.com/watch?v=i4bDhahjng0
+・40歳からのAI活用塾：ChatGPTの音声会話と音声入力のやり方｜声で話す・声で入力する【ChatGPT超入門 #11】
+  https://www.youtube.com/watch?v=mTLnFPhg17g]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-24.mp3" length="10511856" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 05:07:53 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-23 朝のYouTube AIラジオ（全2本）</title>
       <description><![CDATA[2026-12-23 朝のYouTube AIラジオ（全2本）
 
@@ -126,14 +145,7 @@
       <description><![CDATA[2026-12-15 の朝のYouTubeブリーフィング]]></description>
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3" length="8797824" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3</guid>
-      <pubDate>Wed, 23 Dec 2026 05:03:25 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-14 朝のYouTube AIラジオ</title>
-      <description><![CDATA[2026-12-14 の朝のYouTubeブリーフィング]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-14.mp3" length="11370240" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-14.mp3</guid>
-      <pubDate>Wed, 23 Dec 2026 05:03:25 +0900</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:07:53 +0900</pubDate>
     </item>
   </channel>
 </rss>

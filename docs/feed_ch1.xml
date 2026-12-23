@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-24 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-24 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI公式] Animating worlds
+  https://openai.com/index/animating-worlds
+・[OpenAI動向] OpenAI、重力と量子力学の統一目指す「M理論」で新たな宇宙モデル構築 Astra超えの「GPT-Ada」活用 - CNET Japan
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GUldmaHo0YU9XbGFTWE94X1JDOFZ3bWk1UHFhUXV0S2h6MExvUDJvejdrbTdNWXR1aXBkeHYzdGtPbFlZRThHakx1WFhDUVpraWc?oc=5
+・[OpenAI動向] Long Lake、Agents API で特化型エージェントを 1 日でリリース - OpenAI
+  https://news.google.com/rss/articles/CBMifEFVX3lxTE1NWGRVdmZPejJ0MDBJSWU0SzdnSTdYa1Bxcnd4Qkdxc25CMkZqSTd0YWlmYVlWQWZzWGpMYjA4NmhPa3RGV1I0bzlzbEdzRkZEXzhBNmNKR0NRWWtSNjE0SnZxbXFGVTZZdi0yZzN1NGNZbGctai15a1Zrc0g?oc=5
+・[OpenAI動向] の企業向け限定プレビューを発表 - gihyo.jp
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q1pWSVA2MzY5Wk00NXJoSzZNM01GNDktQlptcmRvWldSQmdOcjZzQjJ6RFVjMlREbzAySWNHTmpuYjhTcWJKVzJOWjF0UkdCVFFoNlNsNF9kMmpiYUxsWVRFWGkwSE43Z1g1Rw?oc=5
+・[OpenAI動向] OpenAI、時計版ChatGPTを発表 パーソナルAIエージェントがウェアラブル端末の入り口を書き換える - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE1vbTVvRGg5OGFNQlJWRGt5ZjlOMDRxNDlDNzRQUGQtR1JNQ0dsRzBjZXlsSzgzRGUzVy1zcE9ldUdmcWlSOUx2M1VlMDZjLVQ0dUF6NS1LVFNTN2UzZlNnNHhXWHp1RFd1TWVJZm1iZXE2MWIz?oc=5
+・[Anthropic・Claude動向] 会話で3D設計や物理シミュレーションができる「Claude 3D Builds」 - PC Watch
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tdzVDenpLVUNtZlc5eU90ZkpaWjAybThFeGpxU09YVWExekdaN2N2dGFZWHZ0SGZOc1NCRmpJemo3cl9uNkhBY3J0Y2xJTXA4bjRUak1pZ0tRZXdQMVRDd19WTQ?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] フロントエンドテストを速くしたいならVitestの設定を見直そう
+  https://zenn.dev/socialplus/articles/a06277d632f76d
+・[Zennトレンド] 将棋で「双方負け」になる局面があることをLean 4で証明する
+  https://zenn.dev/ymg_aq/articles/dd26b9afa43de4
+・[Zennトレンド] メタフレームワークと Hono
+  https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks
+・[Zennトレンド] その処理 wasm で書く？ JS で書く？
+  https://zenn.dev/progate/articles/when-to-use-wasm
+・[Zennトレンド] Google Cloud の FDE について紹介
+  https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff
+・[はてなブックマークIT] GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!
+  https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset
+・[はてなブックマークIT] AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報
+  https://news.ltn.com.tw/news/world/breakingnews/5680503
+・[はてなブックマークIT] 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略
+  https://pc.watch.impress.co.jp/docs/news/2167342.html]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-24.mp3" length="8398512" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 04:57:33 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-23 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-23 朝のAI・テックニュースラジオ
 
