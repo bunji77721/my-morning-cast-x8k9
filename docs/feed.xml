@@ -8,6 +8,19 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-25 朝のYouTube AIラジオ（全2本）</title>
+      <description><![CDATA[2026-12-25 朝のYouTube AIラジオ（全2本）
+
+【昨日の新着ピックアップ動画】
+・40歳からのAI活用塾：AIに書かせたnote、1週間で18記事 #shorts
+  https://www.youtube.com/shorts/kW84Y6CgG-c
+・Leo Tohyama：ChatGPT・Claude・Gemini…5つのAIを使い込んでわかった、2026年末の決定的な役割差
+  https://www.youtube.com/watch?v=yZVAex9b5fA]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-25.mp3" length="5886576" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-25.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 04:55:58 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-24 朝のYouTube AIラジオ（全5本）</title>
       <description><![CDATA[2026-12-24 朝のYouTube AIラジオ（全5本）
 
@@ -139,13 +152,6 @@
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-16.mp3" length="8496144" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-16.mp3</guid>
       <pubDate>Wed, 16 Dec 2026 09:26:57 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-15 朝のYouTube AIラジオ</title>
-      <description><![CDATA[2026-12-15 の朝のYouTubeブリーフィング]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3" length="8797824" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-15.mp3</guid>
-      <pubDate>Thu, 24 Dec 2026 05:07:53 +0900</pubDate>
     </item>
   </channel>
 </rss>
