@@ -8,6 +8,21 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-27 朝のYouTube AIラジオ（全3本）</title>
+      <description><![CDATA[2026-12-27 朝のYouTube AIラジオ（全3本）
+
+【昨日の新着ピックアップ動画】
+・にゃんたのAIチャンネル：【2026年末】Claudeの新機能まとめ！Opus 5.6・Projects・音声入力・Artifacts・Duetなど便利な機能について解説してみた
+  https://www.youtube.com/watch?v=DcqoHbSmhLg
+・40歳からのAI活用塾：AIに「出して良い」と言うと皇帝っぽい #shorts
+  https://www.youtube.com/shorts/kxNv6JvKEiY
+・KEITO【AI&WEB ch】：ローカルLLM徹底比較！Muse・Qwen・NVIDIA・GPT OSSなど、どのAIが早くて性能が良い？
+  https://www.youtube.com/watch?v=ULojUPS-O_U]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-27.mp3" length="6754320" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 04:54:32 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-25 朝のYouTube AIラジオ（全2本）</title>
       <description><![CDATA[2026-12-25 朝のYouTube AIラジオ（全2本）
 
@@ -135,23 +150,6 @@
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-17.mp3" length="4356720" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-17.mp3</guid>
       <pubDate>Thu, 17 Dec 2026 04:47:40 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-16 朝のYouTube AIラジオ（全4本）</title>
-      <description><![CDATA[2026-12-16 朝のYouTube AIラジオ（全4本）
-
-【昨日の新着ピックアップ動画】
-・KEITO【AI&WEB ch】：OpenAI Skydiveが凄すぎた！パソコンの使い方を変えてしまった...
-  https://www.youtube.com/watch?v=Hw-r6TkfZ0g
-・40歳からのAI活用塾：何もしてないのに声が1000円分使われてた #shorts
-  https://www.youtube.com/shorts/LPrg8Qj6yhE
-・40歳からのAI活用塾：Opus5.5で国旗ボール動画を制作 #shorts
-  https://www.youtube.com/shorts/uzwXkxITNdM
-・Leo Tohyama：Claude「ホーム画面ウィジェット」最速レビュー。メールも予定も、アプリを開かずに終わる。
-  https://www.youtube.com/watch?v=PKUAx-GA1qI]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-16.mp3" length="8496144" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-16.mp3</guid>
-      <pubDate>Wed, 16 Dec 2026 09:26:57 +0900</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-27 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-27 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI動向] OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ（ITmedia ビジネスオンライン） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5HN3NQaEtPNmRuNEhpcEVkQW9uREd5c2JwdjY2Nk93MWh3MDc0cHpscUN5Q3Y3V1ZnX1N0TnptZ2tOQzBXUkFuNzhram1OZmdYN0NMRjlha2lDNF9PUC11NVN2OU5rZzdEMU5qb3I5SVlmZ2VpLXVnRWtFeFZFX0k?oc=5
+・[OpenAI動向] ChatGPTとCodex、2日連続で利用枠リセットに--高速PC操作「Skydive」も年末年始に週1時間無料 - CNET Japan
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVM2Zzc5M210ZWhicU1YeHZrQWVqazRoVnNUTExMY0FtYWgwWk5EZ25uOTROdUpZU2RmVG55SzA1clM4aEVkdldOOUVzMVRLT3c?oc=5
+・[OpenAI動向] AIの口調でツッコミ合うのが流行中！ 「ChatGPT構文」がZ世代トレンド入り、言葉遊びから広がる2026年 - DXマガジン
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mSkszcWZRQnpPa3IxQ2lNejBwSTVfZHY4R1Q5bThLaElBMG1xOGc1Nmp4NU9Idm00dUo2OFZzcFdJSl9qelJtdE9oMFdOdmRJT3c?oc=5
+・[OpenAI動向] OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される - Gizmodo
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IUkV6Zjk1aDVYbW9XazZGeWFSa05WWV9KR01vcnVHazRIUEFTQ1RDazgzWEJyeHNMOTRqVWstUTBNT3hrMFh0cXgtaFdWMnZpLVUwYWppT21zaVJuMWdpcnE0cGpuQQ?oc=5
+・[Anthropic・Claude動向] Anthropic広報が明かす AI実践術 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HdXZEamkxNndoZENsRlZyZU5nTENMTDZ4Q2FlYWZNa2dJYUphUjhsdWRjVUVMVDNWQ1huZUpCdXRrSnFCVzByNlE2OWNBTTZV?oc=5
+・[Anthropic・Claude動向] トークン爆発を防ぐ、Claude Code実践ノウハウ - 日経クロステック
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kVzZJOHBzNUtVRlVUMVVkRWowSU9XSXRERG91ZDUxLVoxY3NQbU5XM0ZybG9XS3FWQUhJMWJzQmNQdHNQanRQU3l5WUd0TllMWk5zZkNBV29tOXp1TVRF?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] ダークファクトリーを作るためのメンタルモデルと実装例
+  https://zenn.dev/ito/articles/a1631a5b666a67
+・[Zennトレンド] デザイナーとエンジニアは筋トレをしなさい
+  https://zenn.dev/appleworld/articles/53a1b755ef810c
+・[Zennトレンド] マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域
+  https://zenn.dev/google_cloud_jp/articles/82a7572741c218
+・[Zennトレンド] CI/CD をコツコツ改善したら、半分の時間になった
+  https://zenn.dev/my_vision/articles/2026-ci-improvement
+・[はてなブックマークIT] ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）
+  https://forbesjapan.com/articles/detail/109990
+・[はてなブックマークIT] Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG
+  https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai
+・[はてなブックマークIT] 16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える
+  https://gori.me/macbookair/174212
+・[はてなブックマークIT] AI 時代のソフトウェアエンジニアの生き方と学び方
+  https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-27.mp3" length="6924384" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 04:46:10 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-25 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-25 朝のAI・テックニュースラジオ
 
@@ -384,48 +426,6 @@ https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-17.mp3" length="7514928" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-17.mp3</guid>
       <pubDate>Thu, 17 Dec 2026 04:44:41 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-16 朝のAI・テックニュースラジオ</title>
-      <description><![CDATA[2026-12-16 朝のAI・テックニュースラジオ
-
-【テキスト版（台本＆元記事一覧）】
-https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
-
-【主要AIサービス動向（候補素材）】
-・[OpenAI公式] OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-  https://openai.com/index/norad-tracks-santa-2026
-・[OpenAI公式] Meet Skydive
-  https://openai.com/index/meet-skydive
-・[OpenAI公式] Is insurance the answer?
-  https://openai.com/index/is-insurance-the-answer
-・[OpenAI動向] 【声でMacを操作】ChatGPT Skydiveとは？料金と使い方、活用事例を解説 - SHIFT AI
-  https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HNHZZQlNGLVVfbmxxNHdsTXhrZWphQXdPQ2JENmNma2NrdDlaTnBQMi1WeDJEakluM1JhSFN0TUNDZ0kwSHk4b2FB?oc=5
-・[OpenAI動向] OpenAI、27年早期IPO観測 成長戦略などに課題 - 日本経済新聞
-  https://news.google.com/rss/articles/CBMibEFVX3lxTE9FeUpka3MwbnFvOTIyZDQ0VGYwTDFsV1hULXczU1JfeHVxNFRKTWNtV2ZRSEYxME55SXd5aWNrVldOVW50c1htRkU2bmN2aFlROEN4MWtMZlUwaFItUUdQSUxDNW1JbWE5M1BIUg?oc=5
-・[OpenAI動向] ChatGPT、メール代行とMac操作を拡大 タブ統合で「作業するAI」へ - BigGo ファイナンス
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE9ieWg0ZmRram9JYnpBYTY3SF9xZU1QZTlhNmFPbmtLMUw3NVR0YUJLS3RFeVpWeHI1ZlRzTUExMWpFUmpwczN4S3RIc01fRHJHRW83YmlybTZabTBQNEowcTYwRXVBSEVWQ1dvRE9pd3Nwckpr?oc=5
-
-【エンジニア・テック注目記事（候補素材）】
-・[Zennトレンド] Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る
-  https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2
-・[Zennトレンド] Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話
-  https://zenn.dev/kobao/articles/f94bc10f92f0ef
-・[はてなブックマークIT] Pull request artifacts are now in public preview
-  https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/
-・[はてなブックマークIT] Go Contributions in the LLM Era - The Go Programming Language
-  https://go.dev/blog/llm-era
-・[はてなブックマークIT] エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた
-  https://zenn.dev/softbank/articles/1ad6f9bea41ecc
-・[Hacker News] Protect Open Models. Protect Free Speech. Protect American Innovation
-  https://openintelligence.foundation/protect-open-models/
-・[Hacker News] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
-  https://www.youtube.com/watch?v=1Lka-hNXP74
-・[Hacker News] Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
-  https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-16.mp3" length="7258752" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-16.mp3</guid>
-      <pubDate>Wed, 16 Dec 2026 10:34:26 +0900</pubDate>
     </item>
   </channel>
 </rss>
