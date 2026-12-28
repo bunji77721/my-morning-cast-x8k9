@@ -8,6 +8,21 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-29 朝のYouTube AIラジオ（全3本）</title>
+      <description><![CDATA[2026-12-29 朝のYouTube AIラジオ（全3本）
+
+【昨日の新着ピックアップ動画】
+・KEITO【AI&WEB ch】：HP公開、AI、セキュリティで『Cloudflare』が最強な理由を解説&実演！
+  https://www.youtube.com/watch?v=iXtv6ZKPUSg
+・40歳からのAI活用塾：VS CodeのスレッドとOrcaの担当Botは何が違う？　30件以上の待機一覧を実演
+  https://www.youtube.com/watch?v=1v8J9TbC01c
+・40歳からのAI活用塾：承認ボタン1つで、SubstackとXに自動公開 #shorts
+  https://www.youtube.com/shorts/uQOsPXSLQIg]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-29.mp3" length="7689168" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:34 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-28 朝のYouTube AIラジオ（全2本）</title>
       <description><![CDATA[2026-12-28 朝のYouTube AIラジオ（全2本）
 
@@ -137,19 +152,6 @@
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-19.mp3" length="4227120" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-19.mp3</guid>
       <pubDate>Sat, 19 Dec 2026 04:58:41 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-18 朝のYouTube AIラジオ（全2本）</title>
-      <description><![CDATA[2026-12-18 朝のYouTube AIラジオ（全2本）
-
-【昨日の新着ピックアップ動画】
-・Leo Tohyama：僕が普段やっているAI活用を、Lenovo IdeaPad Slim 5i Gen 11でやってみた #PR #LenovoIdeaPad
-  https://www.youtube.com/shorts/jFJyKmSxnN8
-・40歳からのAI活用塾：銀行員に「どうやって知ったんですか？」と聞かれた #shorts
-  https://www.youtube.com/shorts/AHBzxeJkkso]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-18.mp3" length="4610448" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes/2026-12-18.mp3</guid>
-      <pubDate>Fri, 18 Dec 2026 04:53:08 +0900</pubDate>
     </item>
   </channel>
 </rss>
