@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2026-12-31 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2026-12-31 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI動向] OpenAIのAI Foundationsガイド、講座の中身とバッジの取り方 - Pasquale Pillitteri
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVljRG9ndUs0akdkZGNOWUE5ckFubTZqMks2X0l5bWJlMEhCcjRtMWVVRFppRlYtQXRWTzN2MlhHWUYyTGNxTFB2QkJFMzRKT2lKY2NTa1hLRU5adXNnV1A5a0dfUHNKRldVQm12Qy1MZVNXOHFENGtXQTNIREZNeUo1ZWRFR0ZpdzhKWnU3WVN2cDFadkRidg?oc=5
+・[OpenAI動向] コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5
+・[OpenAI動向] Anthropicに後れを取るOpenAI、四半期赤字135億ドル・IPOに支障…Altman交代論まで浮上 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE50TERXbkRlQk9iRXNNS3RpTGVNZXRhSmtwbVVjUVBXYUVQMll2bERJcTJ5RHAyTVQxMjNENzAzSUZMbVRxUHZaWmlhbjEzVXd1UUtyV29YLXV2NklVdUtiNHpVdW5aZUpNVmVhZkxfYmQweUoy?oc=5
+・[OpenAI動向] OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能 - CNET Japan
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE02dWZJUVFCZURxQjQtMUVuSE93b3VhcVVYNjRwUFZQaWxwSjh0Mkd1enk4RkpRcjJVVEZSVW9HNUJfVU9YYzdFbTU2c3hFRzJ5QVE?oc=5
+・[Anthropic・Claude動向] エンジニアがAnthropicのAIでGrokを訓練かとの報道受け、SpaceX株が3%下落 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE1CdUNJUHVsQVdaaW9DZmg3ZkJrOFJRWVlyYVlzUi1kVG9sY3RmdVB3U2RkX2h0Qk5aVkN2UnY2YnRrUU9UTjFjVEZHMmhnUGhmbUJSWWxpakJ0NVNOMmRua2ExZ3hLbUhMLS1seG1oNTI4cXFN?oc=5
+・[Anthropic・Claude動向] データ権利をめぐる対立の後、MuskがTeslaとAnthropicの長期契約を明らかに - Unite.AI
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1remwxdWhzRDlFamEtVnpPNUI0YTRldTBRMkR3TnM2YS1DLVlnck9hbEpZNTZZU0hzbkVTb2I2VmJBQ0tXUG56RmhvSG13cUppNmlGWDc2dTV4NldHWGxubl80UEhEQ0p3UGNSTkpGcFdYRmhjcWc2QjNNQ21LSFQxanQ3RVJVTUVORmNEWE9EQQ?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える
+  https://zenn.dev/acntechjp/articles/0442ace51e45c3
+・[Zennトレンド] TLA+で分散システムの協調処理に潜むバグを見つける
+  https://zenn.dev/cybergarage/articles/a70ce269b78f00
+・[Zennトレンド] LaTeX 論文のたった数文字の改行 (Runt Line) を許さない
+  https://zenn.dev/shunk031/articles/latex-runt-line
+・[Zennトレンド] CYCOMPE 2026 で優勝した話
+  https://zenn.dev/risu729/articles/92737987abb92c
+・[Zennトレンド] ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか
+  https://zenn.dev/loglass/articles/acbc2877bf6d42
+・[はてなブックマークIT] 私の AGENTS.md を紹介します - Qiita
+  https://qiita.com/magicant/items/bff8b34fe1d9093b020e
+・[はてなブックマークIT] 2026 年の Web を振り返る | blog.jxck.io
+  https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html
+・[はてなブックマークIT] Mac を買い替えたときのメモ 2026 - 大西ブログ
+  https://onishi.hatenablog.com/entry/2026/12/30/075137]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-31.mp3" length="8309808" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 04:59:05 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-30 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-30 朝のAI・テックニュースラジオ
 
@@ -384,48 +426,6 @@ https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3" length="6293088" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3</guid>
       <pubDate>Mon, 21 Dec 2026 04:50:38 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-20 朝のAI・テックニュースラジオ</title>
-      <description><![CDATA[2026-12-20 朝のAI・テックニュースラジオ
-
-【テキスト版（台本＆元記事一覧）】
-https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
-
-【主要AIサービス動向（候補素材）】
-・[OpenAI公式] Staying in the loop: Measuring human oversight of agent-mediated AI research
-  https://openai.com/index/human-oversight-of-ai-research
-・[Google AI公式] Google’s 2026 year in review: Research breakthroughs for the agentic era
-  https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
-・[OpenAI動向] 小規模な資産管理会社における ChatGPT、Codex、dot の活用法 - OpenAI
-  https://news.google.com/rss/articles/CBMihgFBVV95cUxQanlIVmZBTUIzNWUzTVAweUN6Q1hsc2kyYmNOZWZET2xwV1hPUFZidlFyQm9JcGU3b0R5YjdtQ2xEejR6dTFKRkxJQkZHZDhKa0QzQXNndVhsN2ZhZ19uWUFyU1VyRnlkVnNFQVN1UTZSdlBjVGE3aExqc0haUUZfZkxWQ1E1Zw?oc=5
-・[OpenAI動向] OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 - ITmedia
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE8teWc2MWhBeHRlcmRmRnM3WFFLUnZEQVhuSEkxQ0tNVkRGNEl4MDhrU1hxRVY4bFZ5bnFhbzVudEp2Zkh5THhFTjM2RGJUcjJmc2JjU1gySUNZQlYycTItVXlnVEdHakhMckE?oc=5
-・[OpenAI動向] 話題のチャットボット「ChatGPT」から期待される防災DX - リスク対策.com
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVlhaRlhxMjQ5VHozRk1jeEZja1BsQzBvdjl6ZTlSZU96dEczVVl5MjUwcnIyUFZ2RnkwVnhwTHp0REFoeGRJeFl4Sng2anppSFVmMVJHZVlpamNUc1E?oc=5
-・[OpenAI動向] Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携 - Gizmodo
-  https://news.google.com/rss/articles/CBMicEFVX3lxTE1jXzJsTWVQdUlsaHloZHpYN0dkMzN5b2k2azlQMnA1UEJ4VkRLWm1iRmc0OFlHRkQ1eFVjcU1UOGlQODFCMk9JcEJwWmJkcVZnY0diMkF4Rm16SXRYdGdDelRhTzdUeEc5WkZmSzFFMm0?oc=5
-
-【エンジニア・テック注目記事（候補素材）】
-・[Zennトレンド] Ceph から学ぶストレージ入門
-  https://zenn.dev/r4ynode/articles/ceph-storage-intro
-・[Zennトレンド] 人に見せるREADMEをもっとリッチにしよう
-  https://zenn.dev/9me/articles/a56f10b524878f
-・[Zennトレンド] Unityでニューラルシェーディングを実装してみた
-  https://zenn.dev/romgameclient/articles/f5058db7c280d6
-・[Zennトレンド] Nano Banana 3のレイヤーでLive2Dバ美肉
-  https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku
-・[Zennトレンド] VPNをプロトコルレベルで理解する
-  https://zenn.dev/gorugoo/articles/fe963211a08f90
-・[はてなブックマークIT] 「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞
-  https://exawizards.com/column/ai-trend/news-12-19-2026/
-・[はてなブックマークIT] Webアプリにすぐ組み込める小さな音声合成モデルを作りました！
-  https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/
-・[はてなブックマークIT] AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース
-  https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-20.mp3" length="7819488" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-20.mp3</guid>
-      <pubDate>Sun, 20 Dec 2026 04:38:55 +0900</pubDate>
     </item>
   </channel>
 </rss>
