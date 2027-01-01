@@ -8,6 +8,48 @@
     <itunes:author>My Morning Cast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2027-01-01 朝のAI・テックニュースラジオ</title>
+      <description><![CDATA[2027-01-01 朝のAI・テックニュースラジオ
+
+【テキスト版（台本＆元記事一覧）】
+https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
+
+【主要AIサービス動向（候補素材）】
+・[OpenAI動向] 今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた - Gizmodo
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SWdCdHVwLTJkRVZpR2FrRTRjSFhuRDlXV3pYbG1vMnhqTDdqVC03RVJMNHp3ZXV5RVZ0RzJlSWRpNGUxbXdfeTJnMHNBYnJxUUZ6ZWpfT0VjNXliMk9nN09TRQ?oc=5
+・[OpenAI動向] 「GPTs」ノーコードで「ChatGPT」をカスタマイズできる機能 - 窓の杜
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZ1VPQ3FEdFVVYjk5LURJSjUwNVNhaEM4VzRyUW5oRUdyUWVnSU5nSUo0YWJmRE5jdEgxeW5CVEt3Q2lGUG9NOGFjQ2lPaGw3NjZsOXNTeUFzdlFMVlpYWFgyMjVyLXp5?oc=5
+・[OpenAI動向] OpenAI財団が10億ドルの助成目標を3ヶ月前倒しで達成 — モデル非依存の異例支援体制と「Frontier for All」フェロー派遣プログラムを始動 - ai.freelance-job.com
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE05M2pnS0pCNG01bVc1V3NYdHhzTlo3emVpUllHWHFBVFpsYmJVS0RiNUN4TUZ0WmZyaThNX0JNdUpJODAyQUg2MUw5WV9GV3oxay05c1FyX2Z4cVZnVjVRQjdkSGFWT1V3R1FPbk53?oc=5
+・[OpenAI動向] ChatGPT、“使い放題”が大幅縮小 画像生成や音声会話も共通の利用枠に ヘビーユーザーには痛手？ - ASCII.jp
+  https://news.google.com/rss/articles/CBMicEFVX3lxTE92NkF1V01HYmNXWTR1aHZlTzZSMWtUZFFVSEtZbmwyQVFQV0lhTGowbGJTZmQxQXdUX0JneGFFdzdBeWFGRVlGUldRZFlFUHdCZGR6cWFQSHpTbVFONWdNcXVMalF6VFNTRkloRlRCaXQ?oc=5
+・[Anthropic・Claude動向] Claudeデスクトップ版にバックグラウンドでの端末スキャン疑惑、Anthropicが米国で全国規模の集団訴訟に直面 - BigGo ファイナンス
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZFRQS0NxVGxEUVUwNm9rVzhBT09nNFFQTGc2Q09rZ0pfd3BRNEZnUTFrcDBIMF9LUk9BcUFlNmdPTXl1MHZxa2VBa09wSjZzWnpVNTd0ZDZGdjVkLTZvYTR3ckJDSnZpYWg0RUN6ZjQwbkJm?oc=5
+・[Anthropic・Claude動向] サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい - Gizmodo
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13OFFCMWMzNTY5NTQ2cVR6S3RtT1dOTVh1Ty1rdTFVUFdZNXFEWjhTNTRiMzljdWlDNVNMSjlWbldWT2dITkVNeVhfUGdWSHZyZTRMNHcwQXhCT2RiSktCRGhmVWJjOEk?oc=5
+
+【エンジニア・テック注目記事（候補素材）】
+・[Zennトレンド] AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）
+  https://zenn.dev/y8dectir/articles/c14aa08333c8fe
+・[Zennトレンド] 自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）
+  https://zenn.dev/y8dectir/articles/61e0756987b143
+・[Zennトレンド] 詳解 筑波大学学園祭を支えた生配信インフラの全貌
+  https://zenn.dev/sohosai/articles/9701b483ebd0e0
+・[Zennトレンド] IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）
+  https://zenn.dev/walnut_963/articles/16ddb36e146045
+・[Zennトレンド] 2026年、オンプレミスLLMは実務で使えるまでに進化した
+  https://zenn.dev/neoai/articles/2832d92c146f4b
+・[はてなブックマークIT] GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト
+  https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/
+・[はてなブックマークIT] 2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先
+  https://note.com/teba_eleven/n/n33d4e23ac125
+・[はてなブックマークIT] Claudeやめた - まいの雑記帳
+  https://mq1.dev/entry/P3T88MOdMBMY]]></description>
+      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2027-01-01.mp3" length="7963632" type="audio/mpeg" />
+      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2027-01-01.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 09:19:21 +0900</pubDate>
+    </item>
+    <item>
       <title>2026-12-31 朝のAI・テックニュースラジオ</title>
       <description><![CDATA[2026-12-31 朝のAI・テックニュースラジオ
 
@@ -384,48 +426,6 @@ https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
       <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-22.mp3" length="8537472" type="audio/mpeg" />
       <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-22.mp3</guid>
       <pubDate>Tue, 22 Dec 2026 04:51:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026-12-21 朝のAI・テックニュースラジオ</title>
-      <description><![CDATA[2026-12-21 朝のAI・テックニュースラジオ
-
-【テキスト版（台本＆元記事一覧）】
-https://bunji77721.github.io/my-morning-cast-x8k9/ch1_text.html
-
-【主要AIサービス動向（候補素材）】
-・[OpenAI動向] マウス以来の新たなPC操作方法、OpenAI「Skydive」 - 株式会社エクサウィザーズ
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kSDl4bGc2X1M2T3pINTJ5Y2lJaGxneGQ3SEtxSFJVVUxnSXJGbHF4U1ZUSkFzYUJ6Q3RRSVlrWWR3Q2RCQVViVTdRQUpoaE4wQWJiZEJlTHJhUzRzRzIwZWhNSFlvQQ?oc=5
-・[OpenAI動向] Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rd2dGdkpqQkFUZGMxd2Z3blpvMmYtcWJpMTVvb1JxdFdGazR6QTN1WFZRcUE0UTZnal9ELU5lWWxqRGdnbGluQWlod3AteldTbWc4ZzBKZGJyM2p0TGkwSUlXYll1WkdaS010SlU3YkJlUjBibFgxOUFHTzRvVWc?oc=5
-・[OpenAI動向] OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開 - ビジネス+IT
-  https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5
-・[OpenAI動向] OpenAIの896ページ数学論文がビットコインのセキュリティ警報を引き起こすも、鍵の解読は確認されず - BigGo ファイナンス
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE0ySUlvLU1qaHZrTERBdDFOMEVCenM0c2FYMHIyUHJlWVI1d0YtUC1iN3hqSWpVdWlMbU1EV0gwbWF3ZmIxN2ljRWk4cFF5WmtRSlJFa0RoVW1nUlYtRDJ3aDl4NnpmMlRSR1RCVU15Wklvclpz?oc=5
-・[Anthropic・Claude動向] 「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1aN0pLU0hVdE9pM2g4WGZ5cFdGZTlmOG5GeUtFLWFtakRjbUI0cS04bVpoc1FscWE2RDVTVWVBTjFVenI2X0JCNlVfdjBJZC1nY2d1NTRGdzBVLTQ3TVlYVmZEOWYxRUxzY0FlODcyaW0xS092bUhxMkxMdW90UkE?oc=5
-・[Anthropic・Claude動向] Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も - ITmedia
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5
-
-【エンジニア・テック注目記事（候補素材）】
-・[Zennトレンド] Authorization: Bearer を書くのをやめて、DPoPを使おう
-  https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer
-・[Zennトレンド] Anthropic が発表した新言語 Rattle が気になったので覗いてみた
-  https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061
-・[Zennトレンド] RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40
-  https://zenn.dev/bpf/articles/c226ce9dea6851
-・[Zennトレンド] 複数プロジェクトを並行で回すときに意識していたこと
-  https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c
-・[Zennトレンド] ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）
-  https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1
-・[はてなブックマークIT] 2026 年に読んでよかった本
-  https://azukiazusa.dev/blog/books-i-liked-in-2026
-・[はてなブックマークIT] 仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）
-  https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison
-・[はてなブックマークIT] 出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ
-  https://togetter.com/li/2786760]]></description>
-      <enclosure url="https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3" length="6293088" type="audio/mpeg" />
-      <guid isPermaLink="false">https://bunji77721.github.io/my-morning-cast-x8k9/episodes_ch1/2026-12-21.mp3</guid>
-      <pubDate>Mon, 21 Dec 2026 04:50:38 +0900</pubDate>
     </item>
   </channel>
 </rss>
